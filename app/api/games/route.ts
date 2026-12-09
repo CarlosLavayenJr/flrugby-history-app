@@ -1,73 +1,84 @@
 import { NextRequest, NextResponse } from "next/server";
-import pool from "@/lib/db";
+import { queryArchive } from "@/lib/db";
+import { gameColumns } from "@/lib/game-records";
+import { clubsBySlug, normalizedTeamKey, teamIdentityByKey } from "@/lib/team-directory";
+import { teamKeySql } from "@/lib/teams";
 
-export async function GET(req: NextRequest) {
-  const { searchParams } = new URL(req.url);
+const LIMIT = 50;
 
-  const championship = searchParams.get("championship");
-  const team        = searchParams.get("team")?.trim();
-  const played      = searchParams.get("played");   // "true" | "false" | ""
-  const dateFrom    = searchParams.get("dateFrom");
-  const dateTo      = searchParams.get("dateTo");
-  const page        = Math.max(1, parseInt(searchParams.get("page") ?? "1"));
-  const limit       = 50;
-  const offset      = (page - 1) * limit;
+function validDate(value: string) {
+  const timestamp = Date.parse(value);
+  return /^\d{4}-\d{2}-\d{2}$/.test(value) &&
+    value.slice(0, 4) !== "0000" &&
+    Number.isFinite(timestamp) &&
+    new Date(timestamp).toISOString().slice(0, 10) === value;
+}
 
-  // Build filter fragments manually (neon tagged template doesn't support
-  // dynamic where clauses via interpolation, so we use parameterised raw query)
+function validInteger(value: string) {
+  return /^\d+$/.test(value) && Number(value) > 0 && Number(value) <= 2147483647;
+}
+
+export async function GET(request: NextRequest) {
+  const filters = request.nextUrl.searchParams;
+  const championship = filters.get("championship");
+  const team = filters.get("team")?.trim();
+  const played = filters.get("played");
+  const dateFrom = filters.get("dateFrom");
+  const dateTo = filters.get("dateTo");
+  const pageInput = filters.get("page") ?? "1";
+  const order = filters.get("order") === "asc" ? "ASC" : "DESC";
+
+  if (
+    !validInteger(pageInput) ||
+    (championship && !validInteger(championship)) ||
+    (played && played !== "true" && played !== "false") ||
+    (dateFrom && !validDate(dateFrom)) ||
+    (dateTo && !validDate(dateTo)) ||
+    (dateFrom && dateTo && dateFrom > dateTo)
+  ) {
+    return NextResponse.json({ error: "Invalid match filters or page number." }, { status: 400 });
+  }
+
+  const page = Number(pageInput);
   const conditions: string[] = [];
-  const params: unknown[]    = [];
-  let p = 1;
+  const parameters: unknown[] = [];
 
-  if (championship) {
-    conditions.push(`g.championship_id = $${p++}`);
-    params.push(parseInt(championship));
+  function bind(value: unknown) {
+    parameters.push(value);
+    return `$${parameters.length}`;
   }
+
+  if (championship) conditions.push(`g.championship_id = ${bind(Number(championship))}`);
   if (team) {
-    conditions.push(`(g.home_team ILIKE $${p} OR g.away_team ILIKE $${p})`);
-    params.push(`%${team}%`);
-    p++;
+    const pattern = bind(`%${team}%`);
+    const names = [`g.home_team ILIKE ${pattern}`, `g.away_team ILIKE ${pattern}`];
+    const key = normalizedTeamKey(team);
+    if (key) {
+      const club = clubsBySlug.get(key) ?? [...clubsBySlug.values()].find(({ name }) => normalizedTeamKey(name) === key);
+      const keys = bind(club ? [...club.programs.values()].flat() : teamIdentityByKey.get(key)?.keys ?? [key]);
+      names.push(`${teamKeySql("g.home_team")} = ANY(${keys}::text[])`, `${teamKeySql("g.away_team")} = ANY(${keys}::text[])`);
+    }
+    conditions.push(`(${names.join(" OR ")})`);
   }
-  if (played === "true")  { conditions.push(`g.played = true`);  }
-  if (played === "false") { conditions.push(`g.played = false`); }
-  if (dateFrom) { conditions.push(`g.date >= $${p++}`); params.push(dateFrom); }
-  if (dateTo)   { conditions.push(`g.date <= $${p++}`); params.push(dateTo);   }
+  if (played) conditions.push(`g.played = ${bind(played === "true")}`);
+  if (dateFrom) conditions.push(`g.date >= ${bind(dateFrom)}::date`);
+  if (dateTo) conditions.push(`g.date < ${bind(dateTo)}::date + 1`);
 
   const where = conditions.length ? `WHERE ${conditions.join(" AND ")}` : "";
-
-  const { rows } = await pool.query(
+  const from = `FROM games g JOIN championships c USING (championship_id) ${where}`;
+  const offset = bind((page - 1) * LIMIT);
+  const [result] = await queryArchive(
     `SELECT
-       g.id,
-       g.championship_id,
-       c.title AS championship,
-       g.date,
-       g.played,
-       g.note,
-       g.home_team,
-       g.home_score,
-       g.away_team,
-       g.away_score,
-       g.home_tries,
-       g.home_competition_pts,
-       g.home_bonus_pts,
-       g.home_total_pts,
-       g.away_tries,
-       g.away_competition_pts,
-       g.away_bonus_pts,
-       g.away_total_pts
-     FROM games g
-     JOIN championships c USING (championship_id)
-     ${where}
-     ORDER BY g.date DESC NULLS LAST, g.id DESC
-     LIMIT ${limit} OFFSET ${offset}`,
-    params
+       (SELECT COUNT(*) ${from}) AS total,
+       COALESCE(json_agg(matches ORDER BY matches.date ${order} NULLS LAST, matches.id ${order}), '[]') AS rows
+     FROM (
+       SELECT ${gameColumns}
+       ${from}
+       ORDER BY g.date ${order} NULLS LAST, g.id ${order}
+       LIMIT ${LIMIT} OFFSET ${offset}
+     ) matches`,
+    parameters,
   );
 
-  const { rows: countRows } = await pool.query(
-    `SELECT COUNT(*) AS count FROM games g ${where}`,
-    params
-  );
-  const count = countRows[0].count;
-
-  return NextResponse.json({ rows, total: parseInt(count as string), page, limit });
+  return NextResponse.json({ rows: result.rows, total: Number(result.total), page, limit: LIMIT });
 }

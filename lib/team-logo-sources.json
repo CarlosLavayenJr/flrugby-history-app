@@ -1,0 +1,687 @@
+{
+  "club-charleston-outlaws": {
+    "name": "Charleston Outlaws RFC",
+    "source": "https://charlestonrugby.com/",
+    "image": "https://charlestonrugby.com/wp-content/themes/charleston-outlaws-theme/assets/img/outlawsLogo.png"
+  },
+  "club-ftl-youth": {
+    "name": "Fort Lauderdale Youth Rugby",
+    "source": "https://www.ftlyouthrugby.com/",
+    "image": "https://www.ftlyouthrugby.com/wp-content/uploads/2024/10/ftl-youth-rugby-logo-white-web-350.png"
+  },
+  "club-phoenix-rugby-7s": {
+    "name": "Phoenix Rugby 7s",
+    "source": "https://womensrugby.org/team/%21/16/phoenix-rugby-7s",
+    "image": "https://womensrugby.org/api/file/image/37/400/400/crop/center/transparent/0/False"
+  },
+  "club-rye": {
+    "name": "Rye Rugby",
+    "source": "https://www.ryerugbyny.org/about-1",
+    "image": "https://images.squarespace-cdn.com/content/v1/5e21e0919e890e78d041d848/1580938059950-XW46FU7MMIC4T23SO766/imageedit__8139601585.png?format=300w"
+  },
+  "club-wando": {
+    "name": "Wando Rugby Club",
+    "source": "https://www.wandorugby.org/about/brand-guidelines",
+    "image": "https://drive.usercontent.google.com/download?id=1x3oR2BwkqNvhNHtL944zGxmLFmwsS4_z&export=download"
+  },
+  "club-woodlands": {
+    "name": "Woodlands Youth Rugby Club",
+    "source": "https://www.wyrc.org/",
+    "image": "https://static.wixstatic.com/media/164ddd_d7f9c39a49a941aa912f1ca78bad27f7~mv2.png"
+  },
+  "college-air-force-academy": {
+    "name": "Air Force Academy",
+    "source": "https://craa.rugby/d1a-men-teams/",
+    "image": "https://craa.rugby/wp-content/uploads/2026/05/AirForce.png"
+  },
+  "college-alabama": {
+    "name": "University of Alabama",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://ncr.rugby/wp-content/uploads/2026/08/university-of-alabama-women-300x300.avif"
+  },
+  "college-army": {
+    "name": "Army",
+    "source": "https://craa.rugby/d1a-men-teams/",
+    "image": "https://craa.rugby/wp-content/uploads/2026/05/Army.png"
+  },
+  "college-auburn-university-men": {
+    "name": "Auburn University Men",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://i0.wp.com/ncr.rugby/wp-content/uploads/2026/08/auburn-university-men-scaled.png?fit=300%2C169&ssl=1"
+  },
+  "college-clemson-university-women": {
+    "name": "Clemson University Women",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://ncr.rugby/wp-content/uploads/2026/08/clemson-university-women-290x300.avif"
+  },
+  "college-davenport-university": {
+    "name": "Davenport University",
+    "source": "https://craa.rugby/d1a-men-teams/",
+    "image": "https://craa.rugby/wp-content/uploads/2026/05/Davenport.png"
+  },
+  "college-georgia-institute-of-technology-women": {
+    "name": "Georgia Institute Of Technology Women",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://ncr.rugby/wp-content/uploads/2026/08/georgia-institute-of-technology-women-300x300.avif"
+  },
+  "college-lander-university-men": {
+    "name": "Lander University Men",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://i0.wp.com/ncr.rugby/wp-content/uploads/2026/08/lander-university-men.png?fit=300%2C300&ssl=1"
+  },
+  "college-lander-university-women": {
+    "name": "Lander University Women",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://ncr.rugby/wp-content/uploads/2026/08/lander-university-women-300x197.avif"
+  },
+  "college-life-university": {
+    "name": "Life University",
+    "source": "https://craa.rugby/d1a-men-teams/",
+    "image": "https://craa.rugby/wp-content/uploads/2026/05/Life.png"
+  },
+  "college-louisiana-state-university-men": {
+    "name": "Louisiana State University Men",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://ncr.rugby/wp-content/uploads/2026/08/louisiana-state-university-men-300x169.avif"
+  },
+  "college-loyola-new-orleans": {
+    "name": "Loyola University New Orleans",
+    "source": "https://loyolawolfpack.com/sports/mens-rugby/schedule",
+    "image": "https://loyolawolfpack.com/images/logos/site/site.png?width=144"
+  },
+  "college-middle-tennessee-state-university-men": {
+    "name": "Middle Tennessee State University Men",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://ncr.rugby/wp-content/uploads/2026/08/middle-tennessee-state-university-men.avif"
+  },
+  "college-mount-saint-mary-s-university": {
+    "name": "Mount Saint Mary's University",
+    "source": "https://craa.rugby/d1a-men-teams/",
+    "image": "https://craa.rugby/wp-content/uploads/2026/05/Mount.png"
+  },
+  "college-penn-state-university": {
+    "name": "Penn State University",
+    "source": "https://craa.rugby/d1a-men-teams/",
+    "image": "https://craa.rugby/wp-content/uploads/2026/05/PennState.png"
+  },
+  "college-queens-university-men": {
+    "name": "Queens University Men",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://i0.wp.com/ncr.rugby/wp-content/uploads/2026/08/queens-university-men-1-scaled.png?fit=300%2C278&ssl=1"
+  },
+  "college-sam-houston-state-university-men": {
+    "name": "Sam Houston State University Men",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://ncr.rugby/wp-content/uploads/2026/08/sam-houston-state-men-300x300.avif"
+  },
+  "college-the-citadel-women": {
+    "name": "The Citadel Women",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://ncr.rugby/wp-content/uploads/2026/08/the-citadel-women.avif"
+  },
+  "college-university-of-arkansas-men": {
+    "name": "University Of Arkansas Men",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://ncr.rugby/wp-content/uploads/2026/08/university-of-arkansas-women-300x132.avif"
+  },
+  "college-university-of-kentucky-men": {
+    "name": "University Of Kentucky Men",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://i0.wp.com/ncr.rugby/wp-content/uploads/2026/08/university-of-kentucky-men.png?fit=300%2C169&ssl=1"
+  },
+  "college-university-of-south-carolina-men": {
+    "name": "University Of South Carolina Men",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://i0.wp.com/ncr.rugby/wp-content/uploads/2026/08/university-of-south-carolina-men.png?fit=273%2C300&ssl=1"
+  },
+  "college-university-of-tennessee-men": {
+    "name": "University Of Tennessee Men",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://i0.wp.com/ncr.rugby/wp-content/uploads/2026/08/university-of-tennessee-men.png?fit=300%2C300&ssl=1"
+  },
+  "college-vanderbilt-university-men": {
+    "name": "Vanderbilt University Men",
+    "source": "https://ncr.rugby/clubs/",
+    "image": "https://i0.wp.com/ncr.rugby/wp-content/uploads/2026/08/vanderbilt-university-men-scaled.png?fit=300%2C169&ssl=1"
+  },
+  "hilton-head": {
+    "name": "Hilton Head Island Rugby Football Club",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/86f8e0998ced83fd2c67728662cb0253d6863176-600x608.webp"
+  },
+  "mlr-anthem-rc": {
+    "name": "Anthem RC",
+    "source": "https://www.majorleague.rugby/teams/nola-gold-4598/fixtures-results",
+    "image": "https://statics-maker.llt-services.com/mlr/images/2025/06/24/xsmall/b71a8348-5820-4f68-9855-0bca8da3ff05-819.png"
+  },
+  "mlr-chicago-hounds": {
+    "name": "Chicago Hounds",
+    "source": "https://www.majorleague.rugby/teams/nola-gold-4598/fixtures-results",
+    "image": "https://statics-maker.llt-services.com/mlr/images/2025/06/24/xsmall/f3b3c133-7394-4c27-81f5-d302a9bcfd5a-687.png"
+  },
+  "mlr-houston-sabercats": {
+    "name": "Houston SaberCats",
+    "source": "https://www.majorleague.rugby/teams/nola-gold-4598/fixtures-results",
+    "image": "https://statics-maker.llt-services.com/mlr/images/2025/06/24/xsmall/923a0d23-bdde-4fe5-80f9-b21b701bf20f-952.png"
+  },
+  "mlr-new-england-free-jacks": {
+    "name": "New England Free Jacks",
+    "source": "https://www.majorleague.rugby/teams/nola-gold-4598/fixtures-results",
+    "image": "https://statics-maker.llt-services.com/mlr/images/2025/06/24/xsmall/1dceff6e-070d-42e2-a6a4-aabf8d9a60fe-678.png"
+  },
+  "mlr-nola-gold": {
+    "name": "NOLA Gold",
+    "source": "https://www.majorleague.rugby/teams/nola-gold-4598/fixtures-results",
+    "image": "https://statics-maker.llt-services.com/mlr/images/2025/06/24/xsmall/63b4f268-5d1a-49c2-8bdd-fadde4d664cd-771.png"
+  },
+  "mlr-old-glory-dc": {
+    "name": "Old Glory DC",
+    "source": "https://www.majorleague.rugby/teams/nola-gold-4598/fixtures-results",
+    "image": "https://statics-maker.llt-services.com/mlr/images/2025/06/24/xsmall/605a85cd-a520-4687-9611-d144a838af44-7.png"
+  },
+  "mlr-san-diego-legion": {
+    "name": "San Diego Legion",
+    "source": "https://www.majorleague.rugby/teams/nola-gold-4598/fixtures-results",
+    "image": "https://statics-maker.llt-services.com/mlr/images/2025/06/24/xsmall/a58a326e-1531-46f4-ba1a-c24b6e5dad45-289.png"
+  },
+  "mlr-seattle-seawolves": {
+    "name": "Seattle Seawolves",
+    "source": "https://www.majorleague.rugby/teams/nola-gold-4598/fixtures-results",
+    "image": "https://statics-maker.llt-services.com/mlr/images/2025/06/24/xsmall/48a432a4-f91a-4cf3-b5a5-83147eb4b312-827.png"
+  },
+  "mlr-utah-warriors": {
+    "name": "Utah Warriors",
+    "source": "https://www.majorleague.rugby/teams/nola-gold-4598/fixtures-results",
+    "image": "https://statics-maker.llt-services.com/mlr/images/2025/06/24/xsmall/7a4dd5e3-67ec-4519-9a5d-765a8cc5ea4d-617.png"
+  },
+  "rugbyfl-1": {
+    "name": "Miami Rugby Football Club, Inc.",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=1&County_ID=42&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/CreatWhiteBackground.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-10": {
+    "name": "St Pete Pelicans",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/eecb948b877dd096d8a4e64f0bffc94bcd1ceea1-500x609.webp",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-100": {
+    "name": "Wellington Wizards Rugby Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=100&County_ID=49&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/wizards.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-101": {
+    "name": "Jupiter Sharks U17",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=124",
+    "image": "https://rugbyfl.com/images/logos/sharks.jpg",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-102": {
+    "name": "Okapi Wanderers",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/e12ba0b68f58ff3379b8a9d183ae628c131e64e7-130x130.gif",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-104": {
+    "name": "Jacksonville Wolverines",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=104&County_ID=15&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/wolverines-01.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-106": {
+    "name": "St. Thomas Aquinas HS",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=100",
+    "image": "https://rugbyfl.com/images/logos/sta.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-107": {
+    "name": "USAR Panthers Red",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=47",
+    "image": "https://rugbyfl.com/images/logos/panthers_1.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-11": {
+    "name": "Orlando Griffins",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/999f6b6c21f9cc7669ff196c184505cad512463a-864x1152.png",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-112": {
+    "name": "Ft. Lauderdale Ruckus U14",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=112",
+    "image": "https://rugbyfl.com/images/logos/Ruckus.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-1128": {
+    "name": "SWFL Lady Hammerheads",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=1128&County_ID=66&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/Lady%20Hammerheads.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-1132": {
+    "name": "St. Pete Pelicans Youth Rugby",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=1132&County_ID=51&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/St%20Pete%20Pelicans%20Youth.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-114": {
+    "name": "Fort Myers U15",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=114",
+    "image": "https://rugbyfl.com/images/logos/FTMyersYouth.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-115": {
+    "name": "Lakeland Lancers",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/10320850b0eff54abbb870e19a0e358c72076bf9-130x130.gif",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-117": {
+    "name": "Central Florida Claymores",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/99bd3855af22a5c234bf0ac13dac921503f8eb96-594x1086.png",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-118": {
+    "name": "South Florida Rugby Football Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=118&County_ID=42&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/SouthFlorida_1.jpg",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-119": {
+    "name": "Ocala Gladiators RFC",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=146",
+    "image": "https://rugbyfl.com/images/logos/ocalagladiatorsrfc.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-12": {
+    "name": "Boca Raton Rugby Football Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=12&County_ID=49&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/boca.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-120": {
+    "name": "Orlando Otters",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/7c9cf71cccd5fc498b6448eb27afcfc9387fc6c3-130x130.gif",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-121": {
+    "name": "St. Thomas University",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=121&County_ID=66&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/STU.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-124": {
+    "name": "Millennia Atlantic University",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=124&County_ID=42&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/MAUvector_1.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-125": {
+    "name": "Miami Sharks RC",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=182",
+    "image": "https://rugbyfl.com/images/logos/Logo%20Miami%20Sharks%20Square.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-126": {
+    "name": "Duval Tides",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=126&County_ID=15&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/Duval%20Tides%2025x25-%20Full%20Color_1.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-13": {
+    "name": "Naples Hammerheads",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/e399cd2b1103c496f6227805ee90366ac3dbda36-500x513.webp",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-16": {
+    "name": "Naples Bears HS",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=139",
+    "image": "https://rugbyfl.com/images/logos/hammies.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-17": {
+    "name": "Weston HS",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=50",
+    "image": "https://rugbyfl.com/images/logos/Weston_2.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-19": {
+    "name": "Trojans U19",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=50",
+    "image": "https://rugbyfl.com/images/logos/Trojan-RFC-logos.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-2": {
+    "name": "Florida International University Rugby Club - Men",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=2&County_ID=42&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/FIU-M.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-24": {
+    "name": "Brevard Red Eyes",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/3e130bbc06669208c09dcb5b1429dc9ccf0d4844-559x632.jpg",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-30": {
+    "name": "Sebastian River HS Varsity",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=100",
+    "image": "https://rugbyfl.com/images/logos/SebastianRiver.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-31": {
+    "name": "University of Miami Rugby Football Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=31&County_ID=42&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/UM-RFC.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-32": {
+    "name": "Florida Atlantic University Rugby Football Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=32&County_ID=49&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/FAU_1.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-33": {
+    "name": "University of South Florida Rugby Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=33&County_ID=27&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/usf%20men.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-34": {
+    "name": "University of Central Florida Men's Rugby Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=34&County_ID=47&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/UCF-Rugby-Logo.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-36": {
+    "name": "Eckerd College RFC",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=36&County_ID=27&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/TritonsLogo.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-37": {
+    "name": "Ave Maria University Gyrenes",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=37&County_ID=11&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/Ave%20Maria%20Gyrene%20Logo.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-38": {
+    "name": "Florida State University WomenÂ´s Rugby Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=38&County_ID=35&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/FSU-Women.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-39": {
+    "name": "University of Florida Women's Rugby Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=39&County_ID=1&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/UFRFC-Logo-oldboys_1.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-40": {
+    "name": "Gainesville Hogs",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/f5863cfe88f107939b2952c2e179f8421adbe713-194x130.heif",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-41": {
+    "name": "Weston Rugby U16",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=13",
+    "image": "https://rugbyfl.com/images/logos/Weston_3.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-42": {
+    "name": "Key Rats Rugby Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=42&County_ID=42&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/key%20biscayne%20nuevo.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-47": {
+    "name": "Estero U19 Boys",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=15",
+    "image": "https://rugbyfl.com/images/logos/Spartan-Rugby-logo-WEB-1.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-49": {
+    "name": "Fort Miami Women's Rugby Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=49&County_ID=6&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/fort-miami-crest-logo-full-color---FINAL.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-5": {
+    "name": "Fort Lauderdale RFC",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/e346c52a1310c42c940215bfc0ca2a695754e27f-500x525.webp",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-50": {
+    "name": "Daytona Coconuts",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/ffef543cd4e7c48277fd36ad05dd63efac9627a2-500x500.webp",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-51": {
+    "name": "Indian River Raptors",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=137",
+    "image": "https://rugbyfl.com/images/logos/IRRC-Official-Logo.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-52": {
+    "name": "Miami Rugby HS",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=78",
+    "image": "https://rugbyfl.com/images/logos/CreatWhiteBackground_1.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-53": {
+    "name": "University of Florida Men's Rugby Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=53&County_ID=1&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/UF%20Mens.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-55": {
+    "name": "Boca Raton Junior Buccaneers",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=55&County_ID=49&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/429939_2903564353445_1781532424_n.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-57": {
+    "name": "University of South Florida Women's Rugby Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=57&County_ID=27&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/USF-W-2014_1.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-58": {
+    "name": "Florida International University Women's Rugby Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=58&County_ID=42&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/FIURugbyLogo.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-59": {
+    "name": "Jacksonville Womenâ€™s Rugby",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=59&County_ID=15&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/Jax-women.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-6": {
+    "name": "Trident Rugby Football Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=6&County_ID=42&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/Tridents.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-60": {
+    "name": "Sarasota Rugby Club",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/d05d46a4533eca0f0caaa49f548e5c30a2a205ee-1024x1024.png",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-62": {
+    "name": "Daytona Beach Chestnuts",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=62&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/Chestnuts-Logo-square.gif",
+    "evidence": "The Daytona Beach women's club listing displays the Chestnuts crest."
+  },
+  "rugbyfl-65": {
+    "name": "Key West Rugby",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=65&County_ID=43&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/keywest.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-66": {
+    "name": "Cape Pirates U17",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=139",
+    "image": "https://rugbyfl.com/images/logos/CPR-Crest.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-67": {
+    "name": "Florida Gulf Coast U",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=137",
+    "image": "https://rugbyfl.com/images/logos/fgcu.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-68": {
+    "name": "University of North Florida Rugby Football Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=68&County_ID=15&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/59142_439648452480_154509_n.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-7": {
+    "name": "Tampa Bay Krewe",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/c1b49363878f88f99abf112d2d5c1428257e5fc5-244x207.png",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-70": {
+    "name": "Florida State University Rugby Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=70&County_ID=35&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/FSU%20Men.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-71": {
+    "name": "FAU Rugby Women",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=140",
+    "image": "https://rugbyfl.com/images/logos/FAUWOMEN.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-72": {
+    "name": "Eckerd Women's Rugby",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=72&County_ID=51&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/sirens.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-73": {
+    "name": "University of Central Florida Women's Rugby Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=73&County_ID=47&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/UCF-Rugby-Logo_1.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-74": {
+    "name": "University of Miami Women's Rugby",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=74&County_ID=42&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/um-women.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-75": {
+    "name": "Treasure Coast Armada",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/9387deb2c2f2a6b7693af5be93ac2a6b2add9445-130x130.png",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-76": {
+    "name": "Palm Beach Panthers",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/18abbd18a5cd3e4d0e65ea12aff7ac1e1de74fce-130x130.gif",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-8": {
+    "name": "Jacksonville Rugby",
+    "source": "https://github.com/CarlosLavayenJr/Claymore-Website",
+    "image": "https://cdn.sanity.io/images/bw1seoll/production/9c3b6d8ef41e532b8b3b071d009e506f5d0fa0a3-130x130.gif",
+    "evidence": "Previously used on the Claymores site; verified against the matching RugbyFL club."
+  },
+  "rugbyfl-80": {
+    "name": "Embry Riddle Aeronautical University",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=80&County_ID=63&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/ERAU.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-82": {
+    "name": "Florida Gulf Coast U Women",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=140",
+    "image": "https://rugbyfl.com/images/logos/fgcu_1.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-84": {
+    "name": "Tallahassee Rugby Football Club",
+    "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=84&County_ID=35&Season_ID=28",
+    "image": "https://rugbyfl.com/images/logos/Updated%20Tallahassee%20Crest.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-89": {
+    "name": "Florida Youth HPP U16 Boys",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=27",
+    "image": "https://rugbyfl.com/images/logos/HPP.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-9": {
+    "name": "Daytona Beach HS Varsity",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=67",
+    "image": "https://rugbyfl.com/images/logos/Daytona_2.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-91": {
+    "name": "Riviera Beach HS",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=78",
+    "image": "https://rugbyfl.com/images/logos/RBMA.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-92": {
+    "name": "Arch McCarthy HS",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=78",
+    "image": "https://rugbyfl.com/images/logos/Mavericks.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-93": {
+    "name": "West Pines U17",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=99",
+    "image": "https://rugbyfl.com/images/logos/westpines.png",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-94": {
+    "name": "Pompano HS",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=78",
+    "image": "https://rugbyfl.com/images/logos/storm.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-96": {
+    "name": "Cardinal Gibbons HS",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=163",
+    "image": "https://rugbyfl.com/images/logos/Cardinal-Gibbons.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-97": {
+    "name": "Naples HS Girls Rugby",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=52",
+    "image": "https://rugbyfl.com/images/logos/naples-bears_1.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "rugbyfl-99": {
+    "name": "Florida Tech Rugby",
+    "source": "https://rugbyfl.com/Season/Championships/Championship.asp?Championship_ID=47",
+    "image": "https://rugbyfl.com/images/logos/fitrc_profile_photo1.gif",
+    "evidence": "Matched by RugbyFL club and team IDs."
+  },
+  "school-cyfarthfa": {
+    "name": "Cyfarthfa High School",
+    "source": "https://www.cyfarthfafoundation.wales/explore/latest/emblems-cyfarthfa/",
+    "image": "https://www.cyfarthfafoundation.wales/download_file/view_inline/9a41d7da-a297-4252-801f-c1b3b4c2fec5/"
+  },
+  "school-saint-ignatius": {
+    "name": "Saint Ignatius High School",
+    "source": "https://ignatiuswildcats.com/sports/varsity-b-rugby/schedule/2026",
+    "image": "https://ignatiuswildcats.com/images/logos/site/site.png"
+  }
+}

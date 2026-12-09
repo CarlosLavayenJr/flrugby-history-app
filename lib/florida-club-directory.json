@@ -1,0 +1,1663 @@
+{
+  "checkedOn": "2026-12-08",
+  "clubs": [
+    {
+      "id": 1,
+      "name": "Miami Rugby Football Club, Inc.",
+      "city": "Miami",
+      "county": "Miami-Dade",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=1&Season_ID=28",
+      "archiveKeys": [
+        "miami-rfc",
+        "miami-rugby",
+        "miami-rugby-b",
+        "miami-rugby-d2",
+        "miami-rugby-d4",
+        "miami-rugby-fc",
+        "miami-rugby-fc-d2",
+        "miami-rugby-fc-d4",
+        "miami-rugby-football-club-inc",
+        "miami-rugby-men-b",
+        "miami-rugby-ob",
+        "miami-rugby-old-body",
+        "miami-rugby-old-boys"
+      ],
+      "founded": 1969,
+      "website": "http://www.miamirugby.com"
+    },
+    {
+      "id": 2,
+      "name": "Florida International University Rugby Club - Men",
+      "city": "Miami",
+      "county": "Miami-Dade",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=2&Season_ID=28",
+      "archiveKeys": [
+        "fiu",
+        "fiu-alumni",
+        "fiu-alumni-2015",
+        "fiu-alumni-m",
+        "fiu-b",
+        "fiu-m",
+        "fiu-m-b",
+        "florida-int-u",
+        "florida-int-u-fiu",
+        "florida-int-univ-m",
+        "florida-int-univ-m-b",
+        "florida-international-u",
+        "florida-international-u-fiu",
+        "florida-international-university-rugby-club-men"
+      ],
+      "founded": 1989,
+      "website": "http://fiurugby.com/"
+    },
+    {
+      "id": 5,
+      "name": "Fort Lauderdale Knights Rugby Football Club",
+      "city": "Fort Lauderdale",
+      "county": "Broward",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=5&Season_ID=28",
+      "archiveKeys": [
+        "fort-lauderdale-knights-rugby-football-club",
+        "ft-lauderdale",
+        "ft-lauderdale-b",
+        "ft-lauderdale-d2",
+        "ft-lauderdale-d3",
+        "ft-lauderdale-dii",
+        "ft-lauderdale-dii-b",
+        "ft-lauderdale-knights",
+        "ft-lauderdale-knights-d2",
+        "ft-lauderdale-knights-rfc",
+        "ft-lauderdale-knights-rfc-d2",
+        "ft-lauderdale-knights-rfc-d3",
+        "ft-lauderdale-old-boys",
+        "ft-lauderdale-silver-knights",
+        "ft-lauderdale-sn"
+      ],
+      "founded": 1975,
+      "website": "http://www.ftlrugby.com/"
+    },
+    {
+      "id": 6,
+      "name": "Trident Rugby Football Club",
+      "city": "Miami",
+      "county": "Miami-Dade",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=6&Season_ID=28",
+      "archiveKeys": [
+        "miami-tridents",
+        "miami-tridents-2nd-xv",
+        "miami-tridents-arp",
+        "miami-tridents-b",
+        "miami-tridents-d1",
+        "miami-tridents-d2",
+        "miami-tridents-d4",
+        "miami-tridents-rfc",
+        "miami-tridents-rfc-d1",
+        "miami-tridents-rfc-d2",
+        "miami-tridents-rfc-d4",
+        "trident-rugby-football-club",
+        "tridents",
+        "tridents-2nd-xv"
+      ],
+      "founded": 1973,
+      "website": "http://www.miamitridentsrugby.com/"
+    },
+    {
+      "id": 7,
+      "name": "Tampa Bay Krewe RFC",
+      "city": "Tampa",
+      "county": "Hillsborough",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=7&Season_ID=28",
+      "archiveKeys": [
+        "tampa",
+        "tampa-2nd-xv",
+        "tampa-b",
+        "tampa-bay",
+        "tampa-bay-krewe",
+        "tampa-bay-krewe-2nd-xv",
+        "tampa-bay-krewe-b",
+        "tampa-bay-krewe-rfc",
+        "tampa-bay-krewe-rfc-d2",
+        "tampa-bay-krewe-rfc-d3",
+        "tampa-bay-krewe-rfc-d4",
+        "tampa-d2",
+        "tampa-d3",
+        "tampa-d4",
+        "tampa-hs-v",
+        "tampa-hs-varsity",
+        "tampa-krewe",
+        "tampa-krewe-16",
+        "tampa-krewe-d2",
+        "tampa-krewe-hs",
+        "tampa-krewe-u16",
+        "tampa-krewe-u19",
+        "tampa-krewe-w",
+        "tampa-krewe-w-d2",
+        "tampa-krewe-women",
+        "tampa-u16",
+        "tampa-u19",
+        "tampa-w",
+        "tampa-w-d2"
+      ],
+      "founded": 1991,
+      "website": "http://krewerugby.com/"
+    },
+    {
+      "id": 8,
+      "name": "Jacksonville Rugby Football Club",
+      "city": "Jacksonville",
+      "county": "Duval",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=8&Season_ID=28",
+      "archiveKeys": [
+        "jacksonville",
+        "jacksonville-d2",
+        "jacksonville-d3",
+        "jacksonville-rfc",
+        "jacksonville-rfc-d2",
+        "jacksonville-rfc-d3",
+        "jacksonville-rugby",
+        "jacksonville-rugby-d3",
+        "jacksonville-rugby-football-club"
+      ],
+      "founded": 1972,
+      "website": "https://jaxrfc.com/"
+    },
+    {
+      "id": 9,
+      "name": "Daytona Beach Lil Nuts High School Rugby Club",
+      "city": "Daytona Beach",
+      "county": "Volusia",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=9&Season_ID=28",
+      "archiveKeys": [
+        "daytona-beach-hs-varsity",
+        "daytona-hs",
+        "daytona-hs-v",
+        "daytona-u19",
+        "daytona-varsity"
+      ],
+      "founded": 2008
+    },
+    {
+      "id": 10,
+      "name": "Bay Area Pelican Rugby Football Club",
+      "city": "St. Petersburg",
+      "county": "Pinellas",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=10&Season_ID=28",
+      "archiveKeys": [
+        "bay-area",
+        "bay-area-pelican",
+        "bay-area-pelican-b",
+        "bay-area-pelican-d3",
+        "bay-area-pelican-rfc",
+        "bay-area-pelican-rfc-d2",
+        "bay-area-pelican-rfc-d3",
+        "bay-area-pelican-rfc-d4",
+        "bay-area-pelican-rugby-football-club",
+        "bay-area-pelicans",
+        "bay-area-pelicans-dii",
+        "bay-area-pelicans-rfc",
+        "lady-pelicans-d3",
+        "pelican",
+        "pelican-rugby-legends",
+        "pelican-womens-rugby-d3",
+        "pelicans",
+        "pelicans-b",
+        "pelicans-d2",
+        "pelicans-d3",
+        "pelicans-d4",
+        "pelicans-dii"
+      ],
+      "founded": 1977,
+      "website": "http://www.pelicanrugby.com"
+    },
+    {
+      "id": 11,
+      "name": "Orlando Rugby Football Club",
+      "city": "Orlando",
+      "county": "Orange",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=11&Season_ID=28",
+      "archiveKeys": [
+        "orlando",
+        "orlando-cape-u19-girls-2018",
+        "orlando-d2",
+        "orlando-d3",
+        "orlando-d4",
+        "orlando-griffins",
+        "orlando-griffins-b",
+        "orlando-griffins-b-2015",
+        "orlando-griffins-rfc",
+        "orlando-griffins-rfc-d2",
+        "orlando-griffins-rfc-d3",
+        "orlando-griffins-rfc-d4",
+        "orlando-griffins-rfc-u23",
+        "orlando-griffins-w",
+        "orlando-griffins-w-d2",
+        "orlando-hs",
+        "orlando-hs-b",
+        "orlando-hs-jv",
+        "orlando-hs-v",
+        "orlando-hs-varsity",
+        "orlando-jv",
+        "orlando-rfc-b",
+        "orlando-rfc-dii-b",
+        "orlando-rfc-u19",
+        "orlando-rugby-fc",
+        "orlando-rugby-football-club",
+        "orlando-u19",
+        "orlando-u19-2020",
+        "orlando-u23",
+        "orlando-varsity",
+        "orlando-w",
+        "orlando-w-2015",
+        "orlando-w-d2",
+        "orlando-women"
+      ],
+      "founded": 1970,
+      "website": "http://www.orlandorugby.com"
+    },
+    {
+      "id": 12,
+      "name": "Boca Raton Rugby Football Club",
+      "city": "Boca Raton",
+      "county": "Palm Beach",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=12&Season_ID=28",
+      "archiveKeys": [
+        "boca-raton",
+        "boca-raton-b",
+        "boca-raton-b-2015",
+        "boca-raton-barfs",
+        "boca-raton-bucaneers",
+        "boca-raton-buccaneers",
+        "boca-raton-buccaneers-d2",
+        "boca-raton-buccaneers-rfc",
+        "boca-raton-buccaneers-rfc-d2",
+        "boca-raton-d2",
+        "boca-raton-d3",
+        "boca-raton-rfc",
+        "boca-raton-rfc-d3",
+        "boca-raton-rfc-dii",
+        "boca-raton-rugby-football-club"
+      ],
+      "founded": 1976,
+      "website": "http://www.bocarugby.com"
+    },
+    {
+      "id": 13,
+      "name": "SWFL Hammerheads Rugby Football Club",
+      "city": "Estero",
+      "county": "Lee",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=13&Season_ID=28",
+      "archiveKeys": [
+        "hammerheads",
+        "hammerheads-d3",
+        "hammerheads-d4",
+        "naples",
+        "naples-b",
+        "naples-d2",
+        "naples-d4",
+        "naples-hammerheads",
+        "naples-hammerheads-rfc",
+        "naples-hammerheads-rfc-d2",
+        "naples-hammerheads-rfc-d4",
+        "naples-hammerheads-rfc-u23",
+        "naples-men",
+        "naples-men-dii-b",
+        "naples-ob",
+        "naples-u23",
+        "swf-hammerheads-rfc",
+        "swf-hammerheads-rfc-d4",
+        "swfl-hammerheads-rfc",
+        "swfl-hammerheads-rfc-d3",
+        "swfl-hammerheads-rugby-football-club"
+      ],
+      "founded": 1993,
+      "website": "http://www.hammerheadrugby.com"
+    },
+    {
+      "id": 16,
+      "name": "SWFL Hammerhead Youth Rugby",
+      "city": "Naples",
+      "county": "Collier",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=16&Season_ID=28",
+      "archiveKeys": [
+        "hammerheads-u19",
+        "naples-a-hs",
+        "naples-b-hs",
+        "naples-bears",
+        "naples-bears-a-hs",
+        "naples-bears-b-hs",
+        "naples-bears-hs",
+        "naples-bears-hs-b",
+        "naples-bears-u14",
+        "naples-bears-u19",
+        "naples-hs-v",
+        "naples-hs-varsity",
+        "naples-jv",
+        "naples-u19",
+        "swfl-hammerheads-u19"
+      ],
+      "founded": 2005
+    },
+    {
+      "id": 17,
+      "name": "Weston HS",
+      "city": "Weston",
+      "county": "Broward",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=17&Season_ID=28",
+      "archiveKeys": [
+        "weston-hs",
+        "weston-u19"
+      ],
+      "website": "http://www.westonrugbyclub.com/"
+    },
+    {
+      "id": 19,
+      "name": "Trojan Rugby Club",
+      "city": "Coral Springs",
+      "county": "Broward",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=19&Season_ID=28",
+      "archiveKeys": [
+        "trojan-rugby",
+        "trojan-rugby-alumni",
+        "trojans-hs",
+        "trojans-u19"
+      ],
+      "founded": 2004
+    },
+    {
+      "id": 24,
+      "name": "Brevard Old Red Eye Rugby Football Club",
+      "city": "Cocoa Beach",
+      "county": "Brevard",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=24&Season_ID=28",
+      "archiveKeys": [
+        "brevard",
+        "brevard-d3",
+        "brevard-old-red-eye",
+        "brevard-old-red-eye-d3",
+        "brevard-old-red-eye-rfc",
+        "brevard-old-red-eye-rfc-d3",
+        "brevard-old-red-eye-rugby-football-club",
+        "brevard-rfc",
+        "brevard-rfc-2014"
+      ],
+      "founded": 1974,
+      "website": "https://www.oldredeyerugby.org/"
+    },
+    {
+      "id": 30,
+      "name": "Sebastian River High School",
+      "city": "Sebastian",
+      "county": "Indian River",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=30&Season_ID=28",
+      "archiveKeys": [
+        "sebastian-hs-girls",
+        "sebastian-hs-girls-2014",
+        "sebastian-river-hs-v",
+        "sebastian-river-hs-varsity",
+        "sebastian-river-u19"
+      ],
+      "founded": 2008
+    },
+    {
+      "id": 31,
+      "name": "University of Miami Rugby Football Club",
+      "city": "Miami",
+      "county": "Miami-Dade",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=31&Season_ID=28",
+      "archiveKeys": [
+        "u-miami",
+        "u-of-miami",
+        "u-of-miami-um",
+        "um",
+        "um-alumni-2018",
+        "um-b",
+        "um-m",
+        "um-men-b",
+        "univ-of-miami",
+        "univ-of-miami-alumni",
+        "univ-of-miami-men-alumni",
+        "univ-of-miami-men-b",
+        "university-of-miami-rugby-football-club"
+      ],
+      "founded": 1969,
+      "website": "https://www.facebook.com/UMRFCmen/"
+    },
+    {
+      "id": 32,
+      "name": "Florida Atlantic University Rugby Football Club",
+      "city": "Boca Raton",
+      "county": "Palm Beach",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=32&Season_ID=28",
+      "archiveKeys": [
+        "fau",
+        "fau-alumni",
+        "fau-alumni-2017-18",
+        "fau-alumni-rugby",
+        "fau-b",
+        "fau-m",
+        "fau-rugby-alumni",
+        "florida-atlantic-alumni",
+        "florida-atlantic-u",
+        "florida-atlantic-u-fau",
+        "florida-atlantic-univ",
+        "florida-atlantic-university-rugby-football-club",
+        "owlboys-fau-alumni"
+      ],
+      "founded": 1990
+    },
+    {
+      "id": 33,
+      "name": "University of South Florida Rugby Club",
+      "city": "Tampa",
+      "county": "Hillsborough",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=33&Season_ID=28",
+      "archiveKeys": [
+        "u-of-south-florida",
+        "u-of-south-florida-usf",
+        "u-of-south-florida-usf-2nd-xv",
+        "u-south-florida-usf",
+        "univ-of-south-florida",
+        "university-of-south-florida-rugby-club",
+        "usf",
+        "usf-2nd-xv",
+        "usf-alumni",
+        "usf-alumni-2014",
+        "usf-b",
+        "usf-m"
+      ],
+      "founded": 1969,
+      "website": "http://www.pitchero.com/clubs/usfmensrugbyclub/"
+    },
+    {
+      "id": 34,
+      "name": "University of Central Florida Men's Rugby Club",
+      "city": "Orlando",
+      "county": "Orange",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=34&Season_ID=28",
+      "archiveKeys": [
+        "u-central-florida",
+        "u-central-florida-ucf",
+        "u-of-central-florida",
+        "u-of-central-florida-ucf",
+        "ucf",
+        "ucf-b",
+        "ucf-m",
+        "ucf-men-b",
+        "univ-of-central-florida",
+        "univ-of-central-florida-b",
+        "university-of-central-florida-men-s-rugby-club"
+      ],
+      "founded": 1988,
+      "website": "https://www.ucfrugby.org/"
+    },
+    {
+      "id": 36,
+      "name": "Eckerd College RFC",
+      "city": "St. Petersburg",
+      "county": "Pinellas",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=36&Season_ID=28",
+      "archiveKeys": [
+        "eckerd",
+        "eckerd-b",
+        "eckerd-college",
+        "eckerd-college-rfc",
+        "eckerd-rugby",
+        "eckerd-u"
+      ],
+      "website": "https://ectritonrugby.wixsite.com/rugby"
+    },
+    {
+      "id": 37,
+      "name": "Ave Maria University Gyrenes",
+      "city": "Ave Maria",
+      "county": "Collier",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=37&Season_ID=28",
+      "archiveKeys": [
+        "ave-maria",
+        "ave-maria-2015",
+        "ave-maria-d4",
+        "ave-maria-u",
+        "ave-maria-u-amu",
+        "ave-maria-u-d4",
+        "ave-maria-u-women",
+        "ave-maria-university-gyrenes"
+      ],
+      "founded": 2008
+    },
+    {
+      "id": 38,
+      "name": "Florida State University Women´s Rugby Club",
+      "city": "Tallahassee",
+      "county": "Leon",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=38&Season_ID=28",
+      "archiveKeys": [
+        "florida-state-u-fsu-w",
+        "florida-state-u-w",
+        "florida-state-u-women",
+        "florida-state-univ-w",
+        "florida-state-university-women-s-rugby-club",
+        "florida-state-w",
+        "fsu-w",
+        "fsu-w-d2"
+      ],
+      "founded": 1975
+    },
+    {
+      "id": 39,
+      "name": "University of Florida Women's Rugby Club",
+      "city": "Gainesville",
+      "county": "Alachua",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=39&Season_ID=28",
+      "archiveKeys": [
+        "u-of-florida-uf-w",
+        "u-of-florida-w",
+        "u-of-florida-w-d1",
+        "u-of-florida-women",
+        "uf-w",
+        "uf-w-d1",
+        "univ-of-florida-w",
+        "university-of-florida-women-s-rugby-club"
+      ],
+      "website": "https://ufwrfc.wordpress.com"
+    },
+    {
+      "id": 40,
+      "name": "Gainesville Rugby Club",
+      "city": "Gainesville",
+      "county": "Alachua",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=40&Season_ID=28",
+      "archiveKeys": [
+        "gainesville",
+        "gainesville-d3",
+        "gainesville-hogs",
+        "gainesville-hogs-d3",
+        "gainesville-hogs-rc",
+        "gainesville-hogs-rfc",
+        "gainesville-hogs-rfc-d3",
+        "gainesville-hogs-rfc-u23",
+        "gainesville-rfc-w",
+        "gainesville-rugby-club",
+        "gainesville-u23",
+        "gainesville-w"
+      ],
+      "founded": 2003,
+      "website": "https://www.hogsrugby.org/"
+    },
+    {
+      "id": 41,
+      "name": "Weston Rugby Youth Division",
+      "city": "Weston",
+      "county": "Broward",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=41&Season_ID=28",
+      "archiveKeys": [
+        "weston-rugby-u16",
+        "weston-u16"
+      ],
+      "founded": 2007
+    },
+    {
+      "id": 42,
+      "name": "Key Rats Rugby Club",
+      "city": "Miami",
+      "county": "Miami-Dade",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=42&Season_ID=28",
+      "archiveKeys": [
+        "key-biscayne-ftl-u14",
+        "key-biscayne-hs",
+        "key-biscayne-hs-v",
+        "key-biscayne-hs-varsity",
+        "key-biscayne-jv",
+        "key-biscayne-osotes",
+        "key-biscayne-rats-u14",
+        "key-biscayne-rats-u15",
+        "key-biscayne-rats-u16",
+        "key-biscayne-rats-u19",
+        "key-biscayne-rats-u19-2nd-xv",
+        "key-biscayne-rugby-rats-hs",
+        "key-biscayne-rugby-rats-u19",
+        "key-biscayne-u10",
+        "key-biscayne-u12",
+        "key-biscayne-u14",
+        "key-biscayne-u15",
+        "key-biscayne-u16",
+        "key-biscayne-u19",
+        "key-biscayne-varsity",
+        "key-rats-rugby-club",
+        "osotes"
+      ],
+      "founded": 2008,
+      "website": "http://www.rugbyrats.com"
+    },
+    {
+      "id": 47,
+      "name": "Estero Spartans RFC",
+      "city": "Estero",
+      "county": "Lee",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=47&Season_ID=28",
+      "archiveKeys": [
+        "estero-u19",
+        "estero-u19-boys"
+      ],
+      "founded": 2012
+    },
+    {
+      "id": 49,
+      "name": "Fort Miami Women's Rugby Club",
+      "city": "Fort Lauderdale",
+      "county": "Broward",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=49&Season_ID=28",
+      "archiveKeys": [
+        "fort-miami",
+        "fort-miami-2015",
+        "fort-miami-d2",
+        "fort-miami-rfc",
+        "fort-miami-rfc-d2",
+        "fort-miami-rfc-w",
+        "fort-miami-w",
+        "fort-miami-women-s-rugby-club"
+      ],
+      "founded": 2010,
+      "website": "https://www.fortmiamiwomensrugby.com"
+    },
+    {
+      "id": 50,
+      "name": "Daytona Beach Rugby Club",
+      "city": "Daytona Beach",
+      "county": "Volusia",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=50&Season_ID=28",
+      "archiveKeys": [
+        "daytona",
+        "daytona-beach",
+        "daytona-beach-coconuts",
+        "daytona-beach-coconuts-d3",
+        "daytona-beach-coconuts-d4",
+        "daytona-beach-coconuts-rfc",
+        "daytona-beach-rugby-club",
+        "daytona-d3",
+        "daytona-d4",
+        "daytona-dii"
+      ],
+      "founded": 1982,
+      "website": "http://www.daytonabeachrugby.org/"
+    },
+    {
+      "id": 51,
+      "name": "Indian River Rugby Club",
+      "city": "Vero Beach",
+      "county": "Indian River",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=51&Season_ID=28",
+      "archiveKeys": [
+        "ind-river-claymores-d4",
+        "indian-river",
+        "indian-river-claymores",
+        "indian-river-claymores-d4",
+        "indian-river-mens-diii",
+        "indian-river-raptors",
+        "indian-river-raptors-u19",
+        "indian-river-u19",
+        "indian-river-u19-girls",
+        "indian-river-w",
+        "indian-river-women",
+        "ir-claymores"
+      ],
+      "founded": 2011,
+      "website": "http://indianriver.wix.com/rugbyclub"
+    },
+    {
+      "id": 52,
+      "name": "Miami Rugby Football Club - Youth Divisions",
+      "city": "Miami",
+      "county": "Miami-Dade",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=52&Season_ID=28",
+      "archiveKeys": [
+        "miami-rugby-hs",
+        "miami-rugby-hs-v",
+        "miami-rugby-hs-varsity",
+        "miami-rugby-u10",
+        "miami-rugby-u12",
+        "miami-rugby-u14",
+        "miami-rugby-u16",
+        "miami-rugby-u19"
+      ],
+      "founded": 2009,
+      "website": "http://www.miamirugby.com/youth-division/"
+    },
+    {
+      "id": 53,
+      "name": "University of Florida Men's Rugby Club",
+      "city": "Gainesville",
+      "county": "Alachua",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=53&Season_ID=28",
+      "archiveKeys": [
+        "u-of-florida",
+        "u-of-florida-uf",
+        "u-of-florida-uf-2nd-xv",
+        "uf",
+        "uf-2nd-xv",
+        "uf-b",
+        "uf-m-2012-13",
+        "uf-men-alumni",
+        "uf-men-b",
+        "univ-of-florida",
+        "univ-of-florida-b",
+        "university-of-florida-men-s-rugby-club"
+      ],
+      "founded": 1969,
+      "website": "http://www.ufrugby.com"
+    },
+    {
+      "id": 55,
+      "name": "Boca Raton Junior Buccaneers",
+      "city": "Boca Raton",
+      "county": "Palm Beach",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=55&Season_ID=28",
+      "archiveKeys": [
+        "barbarians-u16",
+        "boca-hs-girls",
+        "boca-hs-v",
+        "boca-jrs-u14",
+        "boca-jrs-u16",
+        "boca-jrs-u19",
+        "boca-raton-buccaneers-hs",
+        "boca-raton-buccaneers-u14",
+        "boca-raton-buccaneers-u15",
+        "boca-raton-buccaneers-u16",
+        "boca-raton-buccaneers-u19",
+        "boca-raton-hs",
+        "boca-raton-hs-girls",
+        "boca-raton-hs-varsity",
+        "boca-raton-jrs-buccaneers-u14",
+        "boca-raton-jrs-buccaneers-u16",
+        "boca-raton-jrs-buccaneers-u19",
+        "boca-raton-junior-buccaneers",
+        "boca-raton-juniors-hs",
+        "boca-raton-juniors-u14",
+        "boca-raton-u10",
+        "boca-raton-u12",
+        "boca-raton-u14",
+        "boca-raton-u15",
+        "boca-raton-u16",
+        "boca-raton-u19",
+        "boca-raton-varsity"
+      ],
+      "founded": 2012,
+      "website": "https://BRRugby.Com"
+    },
+    {
+      "id": 57,
+      "name": "University of South Florida Women's Rugby Club",
+      "city": "Tampa",
+      "county": "Hillsborough",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=57&Season_ID=28",
+      "archiveKeys": [
+        "u-of-south-fl-usf-w",
+        "u-of-south-florida-w",
+        "u-of-south-florida-women",
+        "u-of-south-florida-women-d2",
+        "univ-of-south-florida-w",
+        "university-of-south-florida-women-s-rugby-club",
+        "usf-w",
+        "usf-w-2014",
+        "usf-w-d2"
+      ],
+      "founded": 1993,
+      "website": "http://studentorgs.usf.edu/womensrugby/"
+    },
+    {
+      "id": 58,
+      "name": "Florida International University Women's Rugby Club",
+      "city": "Miami",
+      "county": "Miami-Dade",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=58&Season_ID=28",
+      "archiveKeys": [
+        "fiu-w",
+        "fiu-w-2014",
+        "fiu-w-2019",
+        "fiu-w-d2",
+        "florida-int-u-w",
+        "florida-int-u-women",
+        "florida-int-u-women-2019",
+        "florida-int-univ-w",
+        "florida-inter-u-fiu-w",
+        "florida-international-university-women-s-rugby-club"
+      ],
+      "founded": 2009
+    },
+    {
+      "id": 59,
+      "name": "Jacksonville Women’s Rugby",
+      "city": "Jacksonville",
+      "county": "Duval",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=59&Season_ID=28",
+      "archiveKeys": [
+        "jacksonville-w",
+        "jacksonville-w-2015",
+        "jacksonville-women",
+        "jacksonville-women-s-rugby",
+        "jacksonville-women-s-rugby-d2"
+      ],
+      "website": "http://jaxwomensrugby.com/"
+    },
+    {
+      "id": 60,
+      "name": "Sarasota Surge RFC",
+      "city": "Sarasota",
+      "county": "Sarasota",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=60&Season_ID=28",
+      "archiveKeys": [
+        "sarasota",
+        "sarasota-b",
+        "sarasota-d3",
+        "sarasota-saracens",
+        "sarasota-surge",
+        "sarasota-surge-rfc",
+        "sarasota-surge-rfc-d3",
+        "sarasota-surge-u15",
+        "sarasota-surge-u16",
+        "sarasota-surge-u17",
+        "sarasota-surge-u19",
+        "sarasota-u10",
+        "sarasota-u12",
+        "sarasota-u14",
+        "sarasota-u15",
+        "sarasota-u16",
+        "sarasota-u17",
+        "sarasota-u19"
+      ],
+      "founded": 2010,
+      "website": "http://www.sarasotarugbyclub.com"
+    },
+    {
+      "id": 62,
+      "name": "Daytona Beach Womens Rugby Club",
+      "city": "Daytona Beach",
+      "county": "Volusia",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=62&Season_ID=28",
+      "archiveKeys": [
+        "daytona-beach-chestnuts",
+        "daytona-w"
+      ],
+      "founded": 2005
+    },
+    {
+      "id": 65,
+      "name": "Key West Rugby",
+      "city": "Key West",
+      "county": "Monroe",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=65&Season_ID=28",
+      "archiveKeys": [
+        "key-west",
+        "key-west-2020",
+        "key-west-rugby",
+        "key-west-rugby-2020",
+        "key-west-rugby-rfc",
+        "key-west-rugby-u19",
+        "key-west-u19"
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Cape Pirates Rugby Club",
+      "city": "Cocoa Beach",
+      "county": "Brevard",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=66&Season_ID=28",
+      "archiveKeys": [
+        "brevard-cape-pirates-u19",
+        "brevard-cape-u19",
+        "cape-hs-jv",
+        "cape-indian-river-u19",
+        "cape-ir-u19",
+        "cape-jv",
+        "cape-pirates",
+        "cape-pirates-hs",
+        "cape-pirates-hs-v",
+        "cape-pirates-hs-varsity",
+        "cape-pirates-u12",
+        "cape-pirates-u14",
+        "cape-pirates-u15",
+        "cape-pirates-u17",
+        "cape-pirates-u19",
+        "cape-pirates-varsity",
+        "cape-u15",
+        "cape-u17",
+        "cape-u19"
+      ],
+      "founded": 2012,
+      "website": "http://www.capepiratesrugby.com"
+    },
+    {
+      "id": 67,
+      "name": "Florida Gulf Coast University Rugby",
+      "city": "Estero",
+      "county": "Lee",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=67&Season_ID=28",
+      "archiveKeys": [
+        "fgcu",
+        "fgcu-m",
+        "florida-gulf-coast-u",
+        "florida-gulf-coast-univ",
+        "florida-gulf-fgcu",
+        "florida-gulf-u-fgcu"
+      ],
+      "founded": 2011
+    },
+    {
+      "id": 68,
+      "name": "University of North Florida Rugby Football Club",
+      "city": "Jacksonville",
+      "county": "Duval",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=68&Season_ID=28",
+      "archiveKeys": [
+        "u-north-florida",
+        "u-of-north-florida",
+        "u-of-north-florida-unf",
+        "unf",
+        "unf-b",
+        "unf-m",
+        "unf-rfc-alumni",
+        "unf-rfc-alumni-2013",
+        "unf-rfc-b",
+        "univ-of-north-florida",
+        "univ-of-north-florida-b",
+        "university-of-north-florida-rugby-football-club"
+      ],
+      "founded": 2003,
+      "website": "http://northfloridarugby.com"
+    },
+    {
+      "id": 70,
+      "name": "Florida State University Rugby Club",
+      "city": "Tallahassee",
+      "county": "Leon",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=70&Season_ID=28",
+      "archiveKeys": [
+        "florida-state",
+        "florida-state-m-b",
+        "florida-state-u",
+        "florida-state-u-1st-xv",
+        "florida-state-u-d2",
+        "florida-state-u-e-xv-fsu",
+        "florida-state-u-fsu",
+        "florida-state-u-fsu-2nd-xv",
+        "florida-state-univ",
+        "florida-state-university-rugby-club",
+        "fsu",
+        "fsu-2nd-xv",
+        "fsu-d2",
+        "fsu-e-xv",
+        "fsu-emerging-xv"
+      ],
+      "founded": 1972,
+      "website": "http://www.fsurugby.org/"
+    },
+    {
+      "id": 71,
+      "name": "Florida Atlantic University Women's Rugby FC",
+      "city": "Boca Raton",
+      "county": "Palm Beach",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=71&Season_ID=28",
+      "archiveKeys": [
+        "fau-rugby-women",
+        "fau-rugby-women-d2",
+        "fau-w",
+        "fau-w-2014",
+        "florida-atlantic-u-fau-w",
+        "florida-atlantic-univ-w"
+      ]
+    },
+    {
+      "id": 72,
+      "name": "Eckerd Women's Rugby",
+      "city": "St. Petersburg",
+      "county": "Pinellas",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=72&Season_ID=28",
+      "archiveKeys": [
+        "eckerd-college-rugby-w",
+        "eckerd-rugby-eck-w",
+        "eckerd-rugby-w",
+        "eckerd-rugby-women",
+        "eckerd-rugby-women-d2",
+        "eckerd-sirens",
+        "eckerd-w",
+        "eckerd-w-2014",
+        "eckerd-w-d2",
+        "eckerd-women-s-rugby"
+      ],
+      "website": "http://eckerdwomensrugby.weebly.com/"
+    },
+    {
+      "id": 73,
+      "name": "University of Central Florida Women's Rugby Club",
+      "city": "Orlando",
+      "county": "Orange",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=73&Season_ID=28",
+      "archiveKeys": [
+        "u-central-florida-ucf-w",
+        "u-central-florida-w",
+        "u-central-florida-women",
+        "u-central-florida-women-d2",
+        "ucf-w",
+        "ucf-w-d1",
+        "ucf-w-d2",
+        "univ-of-central-florida-w",
+        "university-of-central-florida-women-s-rugby-club"
+      ]
+    },
+    {
+      "id": 74,
+      "name": "University of Miami Women's Rugby",
+      "city": "Miami",
+      "county": "Miami-Dade",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=74&Season_ID=28",
+      "archiveKeys": [
+        "u-of-miami-um-w",
+        "u-of-miami-w",
+        "u-of-miami-w-2027",
+        "u-of-miami-women",
+        "u-of-miami-women-d2",
+        "um-w",
+        "um-w-2014",
+        "um-w-d2",
+        "univ-of-miami-w",
+        "university-of-miami-women-s-rugby"
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Treasure Coast Armada RFC",
+      "city": "Port Saint Lucie",
+      "county": "St. Lucie",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=75&Season_ID=28",
+      "archiveKeys": [
+        "treasure-coast",
+        "treasure-coast-armada-rfc",
+        "treasure-coast-armada-women",
+        "treasure-coast-ob",
+        "treasure-coast-old-boys",
+        "treasure-coast-women"
+      ],
+      "founded": 2022
+    },
+    {
+      "id": 76,
+      "name": "Palm Beach Rugby Panthers",
+      "city": "West Palm Beach",
+      "county": "Palm Beach",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=76&Season_ID=28",
+      "archiveKeys": [
+        "palm-beach",
+        "palm-beach-b",
+        "palm-beach-d3",
+        "palm-beach-panthers",
+        "palm-beach-panthers-d3",
+        "palm-beach-panthers-rc",
+        "palm-beach-panthers-rfc",
+        "palm-beach-panthers-rfc-d3",
+        "palm-beach-panthers-rfc-u23",
+        "palm-beach-rugby-panthers",
+        "palm-beach-u23"
+      ],
+      "website": "http://www.palmbeachpanthers.com"
+    },
+    {
+      "id": 80,
+      "name": "Embry Riddle Aeronautical University",
+      "city": "Daytona Beach",
+      "county": "Volusia",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=80&Season_ID=28",
+      "archiveKeys": [
+        "embry-riddle",
+        "embry-riddle-aeronautical-university",
+        "embry-riddle-women"
+      ],
+      "founded": 2012,
+      "website": "https://campusgroups.erau.edu/club_signup?category_tags=2412279&group_type=&view=all"
+    },
+    {
+      "id": 82,
+      "name": "Florida Gulf Coast University Women Rugby",
+      "city": "Estero",
+      "county": "Lee",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=82&Season_ID=28",
+      "archiveKeys": [
+        "fgcu-w",
+        "fgcu-w-2014",
+        "florida-g-coast-univ-w",
+        "florida-gulf-coast-u-fgcu-w",
+        "florida-gulf-coast-u-women",
+        "gulf-coast-w"
+      ],
+      "founded": 2012,
+      "website": "https://fgcu.campuslabs.com/engage/organization/wrugby"
+    },
+    {
+      "id": 84,
+      "name": "Tallahassee Rugby Football Club",
+      "city": "Tallahassee",
+      "county": "Leon",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=84&Season_ID=28",
+      "archiveKeys": [
+        "fsu-b",
+        "tallahassee",
+        "tallahassee-d4",
+        "tallahassee-rfc",
+        "tallahassee-rfc-2014",
+        "tallahassee-rfc-d4",
+        "tallahassee-rfc-u23",
+        "tallahassee-rugby",
+        "tallahassee-rugby-fc",
+        "tallahassee-rugby-football-club",
+        "tallahassee-u23"
+      ],
+      "founded": 2010,
+      "website": "http://www.tallahasseerfc.com"
+    },
+    {
+      "id": 91,
+      "name": "Riviera Beach Maritime Academy (RBMA) Rugby",
+      "city": "Riviera Beach",
+      "county": "Palm Beach",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=91&Season_ID=28",
+      "archiveKeys": [
+        "riviera-beach-hs",
+        "riviera-beach-hs-b",
+        "riviera-beach-hs-girls",
+        "riviera-beach-hs-jv",
+        "riviera-beach-hs-v",
+        "riviera-beach-hs-varsity",
+        "riviera-beach-jv",
+        "riviera-beach-u16"
+      ],
+      "founded": 2013
+    },
+    {
+      "id": 92,
+      "name": "Archbishop McCarthy RFC",
+      "city": "Southwest Ranches",
+      "county": "Broward",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=92&Season_ID=28",
+      "archiveKeys": [
+        "arch-mccarthy-hs",
+        "arch-mccarthy-hs-v",
+        "arch-mccarthy-hs-varsity",
+        "mavericks-hs-v",
+        "mavericks-rfc",
+        "mavericks-varsity"
+      ],
+      "founded": 2013
+    },
+    {
+      "id": 93,
+      "name": "West Pines Wolfhounds Rugby",
+      "city": "Pembroke Pines",
+      "county": "Broward",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=93&Season_ID=28",
+      "archiveKeys": [
+        "west-pines-hs-v",
+        "west-pines-hs-varsity",
+        "west-pines-jv",
+        "west-pines-u10",
+        "west-pines-u12",
+        "west-pines-u14",
+        "west-pines-u17",
+        "west-pines-u19",
+        "west-pines-wildcats-u-6",
+        "west-pines-wildcats-u16"
+      ],
+      "founded": 2013,
+      "website": "http://westpinesrugby.com/"
+    },
+    {
+      "id": 94,
+      "name": "Pompano Trojans RC",
+      "city": "Pompano Beach",
+      "county": "Broward",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=94&Season_ID=28",
+      "archiveKeys": [
+        "pompano-hs",
+        "pompano-hs-v",
+        "pompano-hs-varsity"
+      ],
+      "founded": 2013,
+      "website": "http://www.browardrugby.com"
+    },
+    {
+      "id": 96,
+      "name": "Cardinal Gibbons",
+      "city": "Fort Lauderdale",
+      "county": "Broward",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=96&Season_ID=28",
+      "archiveKeys": [
+        "card-gibbons-hs-v",
+        "cardinal-gibbons",
+        "cardinal-gibbons-hs",
+        "cardinal-gibbons-hs-varsity",
+        "cardinal-gibbons-jv",
+        "cardinal-gibbons-u16",
+        "cardinal-gibbons-u19",
+        "gibbons-u16",
+        "gibbons-u19"
+      ],
+      "founded": 2013,
+      "website": "https://www.cghsfl.org/spring-sports/rugby"
+    },
+    {
+      "id": 97,
+      "name": "Naples Girls Rugby",
+      "city": "Naples",
+      "county": "Collier",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=97&Season_ID=28",
+      "archiveKeys": [
+        "naples-girls-rugby-hs",
+        "naples-hs-girls",
+        "naples-hs-girls-rugby"
+      ],
+      "founded": 2014
+    },
+    {
+      "id": 99,
+      "name": "Florida Tech",
+      "city": "Cocoa",
+      "county": "Brevard",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=99&Season_ID=28",
+      "archiveKeys": [
+        "florida-tech-rugby"
+      ],
+      "founded": 2014
+    },
+    {
+      "id": 100,
+      "name": "Wellington Wizards Rugby Club",
+      "city": "Wellington",
+      "county": "Palm Beach",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=100&Season_ID=28",
+      "archiveKeys": [
+        "wellington-u10",
+        "wellington-u12",
+        "wellington-u14",
+        "wellington-u15",
+        "wellington-u16",
+        "wellington-u17",
+        "wellington-u19",
+        "wellington-u19-girls",
+        "wellington-wizards-rfc",
+        "wellington-wizards-rugby-club",
+        "wellington-wizards-u14",
+        "wellington-wizards-u15",
+        "wellington-wizards-u16",
+        "wellington-wizards-u17",
+        "wellington-wizards-u19",
+        "wellington-wizards-u19-girls",
+        "wizards-hs-jv",
+        "wizards-jv",
+        "wizards-rugby-hs",
+        "wizards-rugby-u14",
+        "wizards-rugby-u19-girls-2018",
+        "wizards-u19-g-2018"
+      ],
+      "founded": 2014,
+      "website": "https://wizardsrugby.org/"
+    },
+    {
+      "id": 101,
+      "name": "Jupiter Sharks Rugby Club",
+      "city": "Jupiter",
+      "county": "Palm Beach",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=101&Season_ID=28",
+      "archiveKeys": [
+        "jupiter-hs-v",
+        "jupiter-hs-varsity",
+        "jupiter-sharks-hs",
+        "jupiter-sharks-hs-v",
+        "jupiter-sharks-u14",
+        "jupiter-sharks-u17",
+        "jupiter-sharks-u19",
+        "jupiter-sharks-u19-girls-2018",
+        "jupiter-sharks-varsity",
+        "jupiter-u17",
+        "jupiter-u19",
+        "jupiter-u19-g-2018"
+      ],
+      "founded": 2014,
+      "website": "https://jupiterrugby.com/"
+    },
+    {
+      "id": 102,
+      "name": "Okapi Wanderers Rugby",
+      "city": "Weston",
+      "county": "Broward",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=102&Season_ID=28",
+      "archiveKeys": [
+        "okapi",
+        "okapi-d4",
+        "okapi-hs-v",
+        "okapi-jv",
+        "okapi-rugby",
+        "okapi-rugby-ob",
+        "okapi-rugby-old-boys",
+        "okapi-u10",
+        "okapi-u12",
+        "okapi-u14",
+        "okapi-u14-jj",
+        "okapi-u14-junior-juice",
+        "okapi-u15",
+        "okapi-u16",
+        "okapi-u17",
+        "okapi-u19",
+        "okapi-u19-2nd-xv",
+        "okapi-u19-pink",
+        "okapi-u19-white",
+        "okapi-wanderers",
+        "okapi-wanderers-hs",
+        "okapi-wanderers-hs-varsity",
+        "okapi-wanderers-jv",
+        "okapi-wanderers-rfc",
+        "okapi-wanderers-rugby",
+        "okapi-wanderers-rugby-d4",
+        "okapi-wanderers-u14",
+        "okapi-wanderers-u15",
+        "okapi-wanderers-u16",
+        "okapi-wanderers-u17",
+        "okapi-wanderers-u19",
+        "okapi-wanderers-u19-2nd-xv",
+        "okapi-wanderers-u19-pink",
+        "okapi-wanderers-u19-white",
+        "okapi-wanderers-u23",
+        "okapi-wanderers-varsity"
+      ],
+      "founded": 2014,
+      "website": "http://www.okapiwanderersrugby.com/"
+    },
+    {
+      "id": 104,
+      "name": "Jacksonville Wolverines",
+      "city": "Jacksonville",
+      "county": "Duval",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=104&Season_ID=28",
+      "archiveKeys": [
+        "jacksonville-u16",
+        "jacksonville-u19",
+        "jacksonville-u19-2027",
+        "jacksonville-wolverines",
+        "jacksonville-wolverines-u16",
+        "jacksonville-wolverines-u19",
+        "jacksonville-wolverines-u19-2027",
+        "westside-u19",
+        "westside-wolverines-u19"
+      ],
+      "founded": 2019
+    },
+    {
+      "id": 105,
+      "name": "Palm Beach Punishers U-19 Rugby Club",
+      "city": "Palm Beach Gardens",
+      "county": "Palm Beach",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=105&Season_ID=28",
+      "archiveKeys": [
+        "palm-beach-punishers"
+      ],
+      "founded": 2014
+    },
+    {
+      "id": 106,
+      "name": "St. Thomas Aquinas High School Rugby Club",
+      "city": "Fort Lauderdale",
+      "county": "Broward",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=106&Season_ID=28",
+      "archiveKeys": [
+        "aquinas-hs-v",
+        "aquinas-hs-varsity",
+        "aquinas-u19",
+        "saint-thomas-hs-jv",
+        "st-thomas-aquinas",
+        "st-thomas-aquinas-hs",
+        "st-thomas-aquinas-rugby",
+        "st-thomas-aquinas-u19"
+      ],
+      "founded": 2014,
+      "website": "http://www.aquinasraiderrugby.net"
+    },
+    {
+      "id": 112,
+      "name": "Fort Lauderdale Ruckus Rugby FC",
+      "city": "Fort Lauderdale",
+      "county": "Broward",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=112&Season_ID=28",
+      "archiveKeys": [
+        "ft-lauderdale-ruckus-u14",
+        "ruckus-rugby-u19-boys",
+        "ruckus-rugby-u19-girls-2018",
+        "ruckus-u19",
+        "ruckus-u19-girls"
+      ],
+      "founded": 2016,
+      "website": "http://www.ftlruckusrugby.com"
+    },
+    {
+      "id": 114,
+      "name": "Fort Myers Youth Rugby",
+      "city": "Fort Myers",
+      "county": "Lee",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=114&Season_ID=28",
+      "archiveKeys": [
+        "fort-myers-u15"
+      ],
+      "founded": 2016
+    },
+    {
+      "id": 115,
+      "name": "Lakeland Lancers Rugby Club",
+      "city": "Lakeland",
+      "county": "Polk",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=115&Season_ID=28",
+      "archiveKeys": [
+        "lakeland",
+        "lakeland-d3",
+        "lakeland-d4",
+        "lakeland-lancers-rfc",
+        "lakeland-lancers-rfc-d3",
+        "lakeland-lancers-rfc-d4",
+        "lakeland-lancers-rugby-club"
+      ],
+      "founded": 2017,
+      "website": "http://www.lancersrugby.com"
+    },
+    {
+      "id": 117,
+      "name": "Central Florida Claymores Rugby Football Club",
+      "city": "Orlando",
+      "county": "Orange",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=117&Season_ID=28",
+      "archiveKeys": [
+        "central-florida-claymores-d3",
+        "central-florida-claymores-rfc",
+        "central-florida-claymores-rugby-football-club",
+        "claymores",
+        "claymores-d3",
+        "claymores-rfc"
+      ],
+      "founded": 2018,
+      "website": "https://Claymoresrfc.com"
+    },
+    {
+      "id": 118,
+      "name": "South Florida Rugby Football Club",
+      "city": "Miami",
+      "county": "Miami-Dade",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=118&Season_ID=28",
+      "archiveKeys": [
+        "soflo",
+        "soflo-d4",
+        "south-florida-rfc",
+        "south-florida-rfc-d4",
+        "south-florida-rugby-football-club"
+      ],
+      "founded": 2019,
+      "website": "http://SoFloRFC.com/"
+    },
+    {
+      "id": 119,
+      "name": "Ocala Rugby Gladiators",
+      "city": "Ocala",
+      "county": "Marion",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=119&Season_ID=28",
+      "archiveKeys": [
+        "ocala",
+        "ocala-d4",
+        "ocala-gladiators-rfc"
+      ],
+      "founded": 2021
+    },
+    {
+      "id": 120,
+      "name": "Orlando Otters RFC",
+      "city": "Orlando",
+      "county": "Orange",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=120&Season_ID=28",
+      "archiveKeys": [
+        "orlando-otters",
+        "orlando-otters-2026",
+        "orlando-otters-rfc"
+      ],
+      "founded": 2022
+    },
+    {
+      "id": 121,
+      "name": "St. Thomas University",
+      "city": "Miami Gardens",
+      "county": "Miami-Dade",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=121&Season_ID=28",
+      "archiveKeys": [
+        "st-thomas",
+        "st-thomas-u-1st-xv",
+        "st-thomas-u-2nd-xv",
+        "st-thomas-u-d1a",
+        "st-thomas-u-d2",
+        "st-thomas-university",
+        "st-thomas-w",
+        "stu",
+        "stu-d1a",
+        "stu-d2"
+      ],
+      "founded": 2022,
+      "website": "https://stubobcats.com/sports/mrugby?path=mrugby"
+    },
+    {
+      "id": 122,
+      "name": "Jacksonville Black Roses",
+      "city": "Jacksonville",
+      "county": "Duval",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=122&Season_ID=28",
+      "archiveKeys": [
+        "jacksonville-black-roses"
+      ],
+      "founded": 2019
+    },
+    {
+      "id": 124,
+      "name": "Millennia Atlantic University",
+      "city": "Doral",
+      "county": "Miami-Dade",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=124&Season_ID=28",
+      "archiveKeys": [
+        "mau",
+        "millennia-atlantic-u",
+        "millennia-atlantic-university"
+      ],
+      "founded": 2023,
+      "website": "https://www.maufl.edu"
+    },
+    {
+      "id": 125,
+      "name": "Miami Sharks",
+      "city": "Miami",
+      "county": "Miami-Dade",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=125&Season_ID=28",
+      "archiveKeys": [
+        "miami-sharks",
+        "miami-sharks-mlr",
+        "miami-sharks-rc"
+      ],
+      "founded": 2022
+    },
+    {
+      "id": 126,
+      "name": "Duval Tides",
+      "city": "Jacksonville",
+      "county": "Duval",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=126&Season_ID=28",
+      "archiveKeys": [
+        "duval-tides",
+        "duval-tides-u19-girls"
+      ],
+      "founded": 2023
+    },
+    {
+      "id": 1127,
+      "name": "Fort Lauderdale Youth",
+      "city": "Fort Lauderdale",
+      "county": "Broward",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=1127&Season_ID=28",
+      "archiveKeys": [
+        "fort-lauderdale-u14",
+        "fort-lauderdale-u14-2027",
+        "fort-lauderdale-u16-2027",
+        "fort-lauderdale-u19",
+        "fort-lauderdale-youth",
+        "ft-lauderdale-u16-2027",
+        "ft-lauderdale-u19"
+      ],
+      "founded": 2024
+    },
+    {
+      "id": 1128,
+      "name": "SWFL Lady Hammerheads",
+      "city": "Bonita Springs",
+      "county": "Lee",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=1128&Season_ID=28",
+      "archiveKeys": [
+        "lady-hammerheads",
+        "lady-hammerheads-d3",
+        "swfl-lady-hammerheads"
+      ],
+      "founded": 2024,
+      "website": "https://www.ladyhammerheads.com"
+    },
+    {
+      "id": 1130,
+      "name": "Miami Sirens",
+      "city": "Miami",
+      "county": "Miami-Dade",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=1130&Season_ID=28",
+      "archiveKeys": [
+        "miami-sirens",
+        "miami-sirens-d3"
+      ],
+      "founded": 2025
+    },
+    {
+      "id": 1131,
+      "name": "Lakeland Falcon Youth Rugby Clubs",
+      "city": "Lakeland",
+      "county": "Polk",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=1131&Season_ID=28",
+      "archiveKeys": [
+        "lakeland-falcon-youth-rugby-clubs"
+      ],
+      "founded": 2025,
+      "website": "https://falconyouthrugby.org/"
+    },
+    {
+      "id": 1132,
+      "name": "St. Pete Pelicans Youth Rugby",
+      "city": "St. Petersburg",
+      "county": "Pinellas",
+      "source": "https://rugbyfl.com/Clubs/Club.asp?Club_ID=1132&Season_ID=28",
+      "archiveKeys": [
+        "pelicans-u19",
+        "st-pete-pelicans-u19",
+        "st-pete-pelicans-youth-rugby"
+      ]
+    }
+  ]
+}
