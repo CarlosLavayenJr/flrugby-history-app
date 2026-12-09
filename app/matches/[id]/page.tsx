@@ -2,6 +2,7 @@ import { cache } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
+import { ExternalLink } from "@/app/components/external-link";
 import { TeamLabel } from "@/app/components/team-logo";
 import { competitionHref } from "@/lib/competition-catalog";
 import { finalScore, gameDateLabel, matchHref, matchTitle } from "@/lib/game-records";
@@ -117,7 +118,7 @@ export default async function MatchPage({ params }: PageProps<"/matches/[id]">) 
               {venue && <div><dt>Field</dt><dd>{venue.name}{venue.streetAddress && <span>{venue.streetAddress}</span>}{location && <span>{location}</span>}</dd></div>}
               {details.referee && <div><dt>Referee</dt><dd>{details.referee}</dd></div>}
               {assistantReferees && <div><dt>Assistant referees</dt><dd>{assistantReferees}</dd></div>}
-              {videoUrl && <div><dt>Video</dt><dd><a className="text-button" href={videoUrl}>Watch match <span aria-hidden="true">↗</span></a></dd></div>}
+              {videoUrl && <div><dt>Video</dt><dd><ExternalLink className="text-button" href={videoUrl}>Watch match <span aria-hidden="true">↗</span></ExternalLink></dd></div>}
               {game.note && <div><dt>Match note</dt><dd>{game.note}</dd></div>}
             </dl>
           </section>
