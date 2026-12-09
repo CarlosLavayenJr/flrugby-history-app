@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Florida Rugby History
 
-## Getting Started
+A searchable archive of Florida rugby matches and championships.
 
-First, run the development server:
+## Local development
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1. Run `npm ci`.
+2. Set `DATABASE_URL` in `.env.local` to a Neon PostgreSQL database with the archive's `games` and `championships` tables.
+3. Run `npm run dev` and open [localhost:3000](http://localhost:3000).
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The archive uses the existing database and ships without a database dump. Run `npm run lint` and `npm run build` to check changes.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Set `SITE_URL` to the public origin on deployment to populate canonical match links, `robots.txt`, and `sitemap.xml`. When available, the app defaults to the Vercel production hostname.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Archive API
 
-## Learn More
+- `GET /api/championships` returns championship IDs and titles.
+- `GET /api/games` returns a page of up to 50 matches and the total matching count. It accepts `championship`, `team`, `played` (`true` or `false`), `dateFrom` and `dateTo` (`YYYY-MM-DD`, inclusive), a one-based `page`, and optional `order=asc` for chronological order.
+- `GET /api/teams` returns Florida directory entries with archived aliases, available programs, unique match counts, and location when available.
 
-To learn more about Next.js, take a look at the following resources:
+## Team identities
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`lib/team-clubs.ts` assigns reviewed archive labels to clubs and their Men’s, Youth, or Women’s programs. The team directory shows one entry per reviewed club, and old squad URLs open the relevant program. Florida directory entries use Youth when neither a reviewed program nor competition records classify them.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+`lib/team-aliases.ts` maps alternate names for the same squad. Use club entries for distinct squads from the same club. Match records retain their original labels, and standings aggregate by squad so two sides from the same club can have separate records.
 
-## Deploy on Vercel
+## Florida club directory
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+`lib/florida-club-directory.json` stores public club names, Florida locations, founding years, websites, RugbyFL club IDs, and historical labels linked to those IDs. `lib/florida-clubs.ts` applies reviewed associations and determines which archive entries appear in the team search. Visiting opponents still have match records and linked archive profiles.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Run `python3 scripts/refresh-florida-clubs.py` to refresh public details and discover clubs in the latest RugbyFL directory. The refresh carries forward historical label links. The website reads the saved snapshot and makes no live requests to RugbyFL.
+
+The Teams map groups records by their listed club city and county. Its local geometry uses the [2025 Census cartographic boundaries](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.2025.html) and [Florida place points](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_gaz_place_12.txt). The directory defaults to descending archived match count.
+
+## Team crests
+
+`lib/team-logos.json` maps normalized team slugs to locally served crests in `public/team-logos`. Multiple squads may share a crest when their club affiliation is verified. Sources for each asset are kept in `lib/team-logo-sources.json`. Florida directory entries without a verified crest display initials and appear under `/teams?crests=missing` for review.
+
+## Competition standings
+
+RugbyFL season and category metadata are keyed by championship ID in `lib/competition-metadata.ts`. Verified pool assignments are stored separately in `lib/competition-pools.ts`.
+
+Archive standings count scored matches with a nonzero recorded table-points award or deduction on at least one side. They exclude marked knockout matches, explicitly non-points results, bye entries and games where both labels resolve to the same team. Pools are ranked separately when they are known. The sort uses table points followed by points difference. The full results and fixture views preserve the remaining records.
+
+## Published season data
+
+`lib/seasons/2026-2027.json` is a snapshot of RugbyFL's published 2026–27 competitions, team lists, fixtures, and results, checked December 8, 2026. The app reads it alongside Neon. A Neon record takes precedence for a fixture with the same competition, date, home team, and away team. The snapshot preserves draft status.
+
+## Match pages
+
+`/matches/[id]` uses the saved match ID. Published snapshot matches use negative IDs. If a matching fixture is later imported into Neon, its original link redirects to the stored match.
+
+The existing columns supply dates, participants, results, notes, tries, and competition points. Match pages also read an optional `games.match_details` JSON object, defined in `lib/matches.ts`, for kickoff timestamps with an offset, venue and address, officials, video, scheduling status, and additional home and away statistics. Apply `db/migrations/001_match_details.sql` before writing those fields to Neon. Existing databases can serve match pages before the migration. Verified published details for selected current matches are kept in `lib/seasons/2026-2027-match-details.json`.

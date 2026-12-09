@@ -1,0 +1,369 @@
+{
+  "teams": {
+    "mavericks-rfc": {
+      "main": "#040403",
+      "secondary": "#127270"
+    },
+    "ave-maria": {
+      "main": "#0A1E3F",
+      "secondary": "#217B4F"
+    },
+    "barbarians-u16": {
+      "main": "#0C355B",
+      "secondary": "#BA3743"
+    },
+    "boca-raton": {
+      "main": "#0E1E5B",
+      "secondary": "#E11B21",
+      "programs": {
+        "youth": {
+          "main": "#0C355B",
+          "secondary": "#BA3743"
+        }
+      }
+    },
+    "brevard-red-eyes": {
+      "main": "#FC636D",
+      "secondary": "#060606"
+    },
+    "brevard-cape-u19": {
+      "main": "#010101",
+      "secondary": "#FFFFFF"
+    },
+    "cape-pirates": {
+      "main": "#010101",
+      "secondary": "#FFFFFF"
+    },
+    "cape-ir-u19": {
+      "main": "#010101",
+      "secondary": "#FFFFFF"
+    },
+    "cardinal-gibbons": {
+      "main": "#D72228",
+      "secondary": "#FFFFFF"
+    },
+    "central-florida-claymores": {
+      "main": "#77C3EF",
+      "secondary": "#FD80B5"
+    },
+    "daytona-beach-chestnuts": {
+      "main": "#592C0E",
+      "secondary": "#146634"
+    },
+    "daytona-youth": {
+      "main": "#156733",
+      "secondary": "#DFC23B"
+    },
+    "daytona-coconuts": {
+      "main": "#156733",
+      "secondary": "#DFC23B"
+    },
+    "duval-tides-u19-girls": {
+      "main": "#5EA2AB",
+      "secondary": "#9E8352"
+    },
+    "eckerd": {
+      "main": "#01015F",
+      "secondary": "#4D868F",
+      "programs": {
+        "women": {
+          "main": "#2B2B3E",
+          "secondary": "#7FABB7"
+        }
+      }
+    },
+    "embry-riddle": {
+      "main": "#03539E",
+      "secondary": "#FFCB06"
+    },
+    "estero-u19": {
+      "main": "#065597",
+      "secondary": "#8B3846"
+    },
+    "fau": {
+      "main": "#003366",
+      "secondary": "#CC0000"
+    },
+    "fgcu": {
+      "main": "#182668",
+      "secondary": "#417832"
+    },
+    "fiu": {
+      "main": "#081E3F",
+      "secondary": "#B6862C"
+    },
+    "florida-select-side": {
+      "main": "#334155",
+      "secondary": "#CBD5E1"
+    },
+    "fsu": {
+      "main": "#782F40",
+      "secondary": "#CEB888"
+    },
+    "florida-tech-rugby": {
+      "main": "#770000",
+      "secondary": "#AB946C"
+    },
+    "florida-youth-hpp-u16b": {
+      "main": "#020202",
+      "secondary": "#FFFFFF"
+    },
+    "florida-youth-hpp-u19b": {
+      "main": "#020202",
+      "secondary": "#FFFFFF"
+    },
+    "fort-lauderdale-rfc": {
+      "main": "#8E143A",
+      "secondary": "#FAE939",
+      "programs": {
+        "youth": {
+          "main": "#152F40",
+          "secondary": "#FFFFFF"
+        }
+      }
+    },
+    "fort-miami": {
+      "main": "#031E31",
+      "secondary": "#07472B"
+    },
+    "fort-myers-u15": {
+      "main": "#1D1A1B",
+      "secondary": "#FFFFFF"
+    },
+    "gainesville-hogs": {
+      "main": "#9F2928",
+      "secondary": "#151112"
+    },
+    "gainesville-w": {
+      "main": "#9F2928",
+      "secondary": "#151112"
+    },
+    "indian-river": {
+      "main": "#17130D",
+      "secondary": "#E2D937"
+    },
+    "jacksonville-axemen": {
+      "main": "#123B66",
+      "secondary": "#EE3A43"
+    },
+    "jacksonville-rugby": {
+      "main": "#29271F",
+      "secondary": "#CAAA62"
+    },
+    "jacksonville-wolverines": {
+      "main": "#A21C28",
+      "secondary": "#040202"
+    },
+    "jacksonville-w": {
+      "main": "#0C0908",
+      "secondary": "#4C2928"
+    },
+    "jupiter-sharks-rugby": {
+      "main": "#000000",
+      "secondary": "#FFFFFF"
+    },
+    "key-biscayne-rats": {
+      "main": "#C5D7EE",
+      "secondary": "#3C3F63"
+    },
+    "key-biscayne-ftl-u14": {
+      "main": "#C5D7EE",
+      "secondary": "#3C3F63"
+    },
+    "key-west-rugby": {
+      "main": "#010101",
+      "secondary": "#FFFFFF"
+    },
+    "lakeland-lancers": {
+      "main": "#02012F",
+      "secondary": "#AB051D"
+    },
+    "mau": {
+      "main": "#243B66",
+      "secondary": "#C5AE83"
+    },
+    "miami-rugby": {
+      "main": "#060605",
+      "secondary": "#AB9313"
+    },
+    "miami-sharks": {
+      "main": "#F00AA7",
+      "secondary": "#16B5E4"
+    },
+    "miami-tridents": {
+      "main": "#54B5DF",
+      "secondary": "#683033"
+    },
+    "naples": {
+      "main": "#038646",
+      "secondary": "#161616",
+      "programs": {
+        "youth": {
+          "main": "#028F4F",
+          "secondary": "#030504"
+        },
+        "women": {
+          "main": "#1D404B",
+          "secondary": "#C47685"
+        }
+      }
+    },
+    "naples-hs-girls": {
+      "main": "#1A511B",
+      "secondary": "#C64323"
+    },
+    "north-florida-select-side-hs": {
+      "main": "#334155",
+      "secondary": "#CBD5E1"
+    },
+    "north-florida-select-side-u16s": {
+      "main": "#334155",
+      "secondary": "#CBD5E1"
+    },
+    "ocala": {
+      "main": "#0D0D0D",
+      "secondary": "#DCDCDC"
+    },
+    "okapi-wanderers": {
+      "main": "#1E1A1A",
+      "secondary": "#FFFFFF"
+    },
+    "orlando-otters": {
+      "main": "#064E8C",
+      "secondary": "#E0D997"
+    },
+    "orlando": {
+      "main": "#031240",
+      "secondary": "#E18526"
+    },
+    "palm-beach": {
+      "main": "#201D1E",
+      "secondary": "#FFFFFF"
+    },
+    "phoenix-rugby-7s": {
+      "main": "#F80517",
+      "secondary": "#000000"
+    },
+    "pompano-hs-v": {
+      "main": "#066E65",
+      "secondary": "#E46B20"
+    },
+    "riviera-beach-hs": {
+      "main": "#0C4271",
+      "secondary": "#D7D9DC"
+    },
+    "ruckus-u19": {
+      "main": "#27315A",
+      "secondary": "#CE383C"
+    },
+    "sarasota-rugby-club": {
+      "main": "#152A5D",
+      "secondary": "#9E9E9F"
+    },
+    "sebastian-river-rugby": {
+      "main": "#05549C",
+      "secondary": "#9DA4A8"
+    },
+    "soflo": {
+      "main": "#021512",
+      "secondary": "#EC8FAC"
+    },
+    "south-florida-select-side-hs": {
+      "main": "#334155",
+      "secondary": "#CBD5E1"
+    },
+    "south-florida-select-side-u16s": {
+      "main": "#334155",
+      "secondary": "#CBD5E1"
+    },
+    "southtech-u19-girls": {
+      "main": "#33389B",
+      "secondary": "#C5392F"
+    },
+    "st-pete-pelicans": {
+      "main": "#11113C",
+      "secondary": "#FFFFFF",
+      "programs": {
+        "youth": {
+          "main": "#1244AD",
+          "secondary": "#F6EC89"
+        }
+      }
+    },
+    "st-thomas-aquinas": {
+      "main": "#18150C",
+      "secondary": "#C1B409"
+    },
+    "stu": {
+      "main": "#08244F",
+      "secondary": "#741A28"
+    },
+    "tallahassee-rugby": {
+      "main": "#867D53",
+      "secondary": "#120F09"
+    },
+    "tampa-krewe": {
+      "main": "#6A1F30",
+      "secondary": "#FBD92A"
+    },
+    "treasure-coast-armada": {
+      "main": "#00ABA6",
+      "secondary": "#010305"
+    },
+    "trojan-rugby": {
+      "main": "#020202",
+      "secondary": "#FFFFFF"
+    },
+    "ucf": {
+      "main": "#000000",
+      "secondary": "#EDB80D"
+    },
+    "uf": {
+      "main": "#0021A5",
+      "secondary": "#FA4616"
+    },
+    "um": {
+      "main": "#005030",
+      "secondary": "#F47321"
+    },
+    "unf": {
+      "main": "#0A233F",
+      "secondary": "#A7A8A9"
+    },
+    "usf": {
+      "main": "#006747",
+      "secondary": "#CFC493"
+    },
+    "uwf": {
+      "main": "#005EA6",
+      "secondary": "#007A33"
+    },
+    "wellington-wizards": {
+      "main": "#1D8F25",
+      "secondary": "#010601"
+    },
+    "west-pines-rugby": {
+      "main": "#1C3950",
+      "secondary": "#61B955"
+    },
+    "weston-hs": {
+      "main": "#356534",
+      "secondary": "#FFFFFF"
+    },
+    "weston-u16": {
+      "main": "#356534",
+      "secondary": "#FFFFFF"
+    },
+    "mt-saint-mary-s": {
+      "main": "#002855",
+      "secondary": "#84754E"
+    },
+    "wando-u19-sc": {
+      "main": "#6B1317",
+      "secondary": "#FFFFFF",
+      "aliases": [
+        "wando-u16-sc"
+      ]
+    }
+  }
+}
