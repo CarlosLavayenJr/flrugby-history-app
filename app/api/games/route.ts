@@ -67,13 +67,18 @@ export async function GET(request: NextRequest) {
   const where = conditions.length ? `WHERE ${conditions.join(" AND ")}` : "";
   const from = `FROM games g JOIN championships c USING (championship_id) ${where}`;
   const offset = bind((page - 1) * LIMIT);
+  // Team filters do text matching and normalize both team names. Reuse the
+  // filtered rows for the count and page when that work is needed.
+  const filtered = team ? `WITH filtered_games AS MATERIALIZED (SELECT ${gameColumns} ${from})` : "";
+  const countFrom = team ? "FROM filtered_games" : from;
+  const pageFrom = team ? "SELECT g.* FROM filtered_games g" : `SELECT ${gameColumns} ${from}`;
   const [result] = await queryArchive(
-    `SELECT
-       (SELECT COUNT(*) ${from}) AS total,
+    `${filtered}
+     SELECT
+       (SELECT COUNT(*) ${countFrom}) AS total,
        COALESCE(json_agg(matches ORDER BY matches.date ${order} NULLS LAST, matches.id ${order}), '[]') AS rows
      FROM (
-       SELECT ${gameColumns}
-       ${from}
+       ${pageFrom}
        ORDER BY g.date ${order} NULLS LAST, g.id ${order}
        LIMIT ${LIMIT} OFFSET ${offset}
      ) matches`,
