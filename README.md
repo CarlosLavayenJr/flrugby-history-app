@@ -18,6 +18,15 @@ Set `SITE_URL` to the public origin on deployment to populate canonical match li
 - `GET /api/games` returns a page of up to 50 matches and the total matching count. It accepts `championship`, `team`, `played` (`true` or `false`), `dateFrom` and `dateTo` (`YYYY-MM-DD`, inclusive), a one-based `page`, and optional `order=asc` for chronological order.
 - `GET /api/teams` returns Florida directory entries with archived aliases, available programs, unique match counts, and location when available.
 
+## Club admin
+
+`/admin` lets one authorized GitHub account update Florida club display names. The directory and club profiles show the saved name. Club URLs, historical match labels, and standings preserve their original identifiers. Each change records the previous name, the editor’s GitHub account ID, and the time. Restoring the previous name creates another audit entry.
+
+1. Apply `db/migrations/002_club_display_names.sql` to the Neon database for the environment.
+2. Create a GitHub OAuth app with a callback URL like `https://flrugby.com/api/auth/callback/github` for production or `http://localhost:3000/api/auth/callback/github` for local development.
+3. Set `AUTH_GITHUB_ID`, `AUTH_GITHUB_SECRET`, a randomly generated `AUTH_SECRET`, and `ADMIN_GITHUB_ACCOUNT_ID` in the server environment. The admin account ID is the numeric GitHub user ID. `gh api users/YOUR_GITHUB_LOGIN --jq .id` returns it.
+4. Open `/admin` and select a club to edit. Use a separate Neon branch when testing the workflow from a deployment preview.
+
 ## Team identities
 
 `lib/team-clubs.ts` assigns reviewed archive labels to clubs and their Men’s, Youth, or Women’s programs. The team directory shows one entry per reviewed club, and old squad URLs open the relevant program. Florida directory entries use Youth when neither a reviewed program nor competition records classify them.
@@ -73,3 +82,9 @@ npm run --silent import:apply -- SOURCE results.csv reviewed-preview.json
 ```
 
 Review the report before running the second command. The entire file must clear validation and conflict checks. The apply command compares the reviewed report again inside its write transaction, records the source identifiers and archive match IDs, and returns a receipt. Repeating an applied file with its original report returns the saved receipt. Completing a fixture in Neon retains its ID and other stored data. A final score alone leaves tries and competition points as recorded. Start with a separate Neon branch when testing an import.
+
+With club admin sign-in configured, apply `db/migrations/005_admin_match_import_drafts.sql` to use `/admin/imports`. Browser uploads accept UTF-8 CSV files up to 750 KiB. Each review stays available to its uploader for 24 hours. Approved browser imports record the approver’s GitHub account ID in the ledger. The original upload is cleared after approval or when the preview is discarded. A later upload clears expired drafts belonging to that account.
+
+### Correct a recorded score
+
+Apply `db/migrations/006_match_score_changes.sql` to enable edits from `/admin/scores`. Look up a played match stored in Neon by team name, match ID, or its FLRugby URL. Both scores and a reason are required. The game keeps its existing URL and stored tries and league points. Each edit records the old scores, new scores, reason, time, and editor’s GitHub account ID. If another write changes the match while you are editing, review the current score before resubmitting.
