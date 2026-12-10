@@ -1,12 +1,18 @@
 import { Suspense } from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { TeamLabel } from "@/app/components/team-logo";
 import { HomeStandings } from "@/app/components/home-standings";
 import { MatchScoreLink } from "@/app/components/match-score-link";
 import { resultHighlights } from "@/lib/competitions";
 import { gameDateLabel } from "@/lib/game-records";
+import { siteUrl } from "@/lib/site-url";
 
 export const dynamic = "force-dynamic";
+
+export async function generateMetadata(): Promise<Metadata> {
+  return { alternates: { canonical: siteUrl("/") } };
+}
 
 async function MatchHighlights({ view }: { view: "results" | "fixtures" }) {
   const rows = await resultHighlights(view).catch(() => null);

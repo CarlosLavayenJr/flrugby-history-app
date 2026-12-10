@@ -6,8 +6,9 @@ import { notFound, redirect } from "next/navigation";
 import { ExternalLink } from "@/app/components/external-link";
 import { MatchList } from "@/app/components/match-list";
 import { floridaClubInfo } from "@/lib/florida-clubs";
+import { siteUrl } from "@/lib/site-url";
 import { teamProgramLabels } from "@/lib/team-clubs";
-import { clubProgramByKey, clubsBySlug, teamIdentityByKey, teamProfileHref } from "@/lib/team-directory";
+import { clubProgramByKey, clubsBySlug, matchCountLabel, teamIdentityByKey, teamProfileHref } from "@/lib/team-directory";
 import { clubPaletteStyle } from "@/lib/team-palette";
 import { getTeamProfile, TEAM_PAGE_SIZE } from "@/lib/teams";
 
@@ -23,8 +24,16 @@ export async function generateMetadata({ params, searchParams }: PageProps<"/tea
   const team = resolveTeam(slug, filters.program);
   const profile = await loadTeamProfile(team.slug, requestedPage(filters.page), team.program);
   if (!profile) return {};
+  const page = requestedPage(filters.page);
   const label = team.program ? ` ${teamProgramLabels[team.program]}` : "";
-  return { title: `${profile.name}${label}` };
+  const name = `${profile.name}${label}`;
+  const title = page > 1 ? `${name} · Match history page ${page}` : name;
+  const club = floridaClubInfo(team.slug, profile.aliases, team.program);
+  const location = club ? ` in ${club.city}, Florida` : "";
+  const history = profile.total ? `Browse ${matchCountLabel(profile.total)} in the FLRugby archive.` : "View the team profile on FLRugby.";
+  const description = `${name}${location}. ${history}`;
+  const url = siteUrl(teamProfileHref(team.slug, team.program, page));
+  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url, siteName: "FLRugby" } };
 }
 
 function validSlug(slug: string) {

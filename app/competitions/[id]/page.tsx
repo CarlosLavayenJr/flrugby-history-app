@@ -9,12 +9,18 @@ import { getCompetition } from "@/lib/competitions";
 import { competitionStandings } from "@/lib/standings";
 import { seasonSnapshotDate } from "@/lib/season-snapshot";
 import { gameDateLabel } from "@/lib/game-records";
+import { siteUrl } from "@/lib/site-url";
 
 const loadCompetition = cache((id: string) => /^\d{1,9}$/.test(id) ? getCompetition(Number(id)) : null);
 
 export async function generateMetadata({ params }: PageProps<"/competitions/[id]">): Promise<Metadata> {
   const competition = await loadCompetition((await params).id);
-  return competition ? { title: `${competition.name} · ${seasonLabel(competition.season)}` } : {};
+  if (!competition) return {};
+  const season = competition.season ? ` for the ${seasonLabel(competition.season)} season` : "";
+  const title = competition.season ? `${competition.name} · ${seasonLabel(competition.season)}` : competition.name;
+  const description = `Browse standings, recorded results, and fixtures for ${competition.name}${season} on FLRugby.`;
+  const url = siteUrl(competitionHref(competition.id));
+  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url, siteName: "FLRugby" } };
 }
 
 export default async function CompetitionPage({ params, searchParams }: PageProps<"/competitions/[id]">) {

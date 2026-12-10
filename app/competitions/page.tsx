@@ -1,8 +1,15 @@
 import type { Metadata } from "next";
 import { CompetitionDirectory } from "@/app/components/competition-directory";
 import { listCompetitions } from "@/lib/competitions";
+import { siteUrl } from "@/lib/site-url";
 
-export const metadata: Metadata = { title: "Competitions" };
+export async function generateMetadata(): Promise<Metadata> {
+  return {
+    title: "Competitions",
+    description: "Explore Florida rugby competitions by season, with division standings, match results, and schedules.",
+    alternates: { canonical: siteUrl("/competitions") },
+  };
+}
 
 export default async function CompetitionsPage({ searchParams }: PageProps<"/competitions">) {
   const [{ season }, competitions] = await Promise.all([searchParams, listCompetitions()]);
