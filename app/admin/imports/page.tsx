@@ -101,7 +101,11 @@ export default async function AdminImportsPage({ searchParams }: PageProps<"/adm
                   {row.home_team} vs {row.away_team} · {row.date} · {row.competition ?? row.championship_id}
                   {row.status === "final" && <> · {row.home_score ?? "—"}–{row.away_score ?? "—"}</>}
                   {row.reasons.length > 0 && <> · {row.reasons.map((reason) => reason.replaceAll("_", " ")).join(", ")}</>}
-                  {ids.map((id) => <span key={id}> · <Link href={matchHref(id)} prefetch={false}>Archive match {id}</Link></span>)}
+                  {ids.map((id) => (
+                    <span key={id}> · <Link href={matchHref(id)} prefetch={false}>Archive match {id}</Link>
+                      {id > 0 && row.reasons.includes("archive_result_differs") && <> · <Link href={`/admin/scores?match=${id}`} prefetch={false}>Review recorded score</Link></>}
+                    </span>
+                  ))}
                 </li>
               );
             })}
