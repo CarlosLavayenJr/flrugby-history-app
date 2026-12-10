@@ -51,3 +51,14 @@ Archive standings count scored matches with a nonzero recorded table-points awar
 `/matches/[id]` uses the saved match ID. Published snapshot matches use negative IDs. If a matching fixture is later imported into Neon, its original link redirects to the stored match.
 
 The existing columns supply dates, participants, results, notes, tries, and competition points. Match pages also read an optional `games.match_details` JSON object, defined in `lib/matches.ts`, for kickoff timestamps with an offset, venue and address, officials, video, scheduling status, and additional home and away statistics. Apply `db/migrations/001_match_details.sql` before writing those fields to Neon. Existing databases can serve match pages before the migration. Verified published details for selected current matches are kept in `lib/seasons/2026-2027-match-details.json`.
+
+## Preview match imports
+
+Run `npm run --silent import:preview -- SOURCE results.csv` from the repository root. Give each row a stable ID from that source. The command compares results with Neon and the saved season snapshot using a read-only database transaction and prints a JSON report.
+
+```csv
+source_match_id,championship_id,date,home_team,away_team,status,home_score,away_score
+example-123,202,2027-03-13,Tampa Krewe (D2),Lakeland (D3),scheduled,,
+```
+
+Use a championship ID already shown by `/api/championships`. Use a date in `YYYY-MM-DD` format, blank scores for `scheduled`, and both scores for `final`. The report distinguishes new records, completed fixtures, unchanged records, rows needing review, and invalid rows. Results with different scores, reversed teams, competing records, or unfamiliar team labels require review. Each row includes the source file line and any matching archive IDs. Exit code 2 means the report contains rows requiring attention, and 1 indicates a file, format, or database error. The utility accepts UTF-8 CSV files up to 2 MiB.
