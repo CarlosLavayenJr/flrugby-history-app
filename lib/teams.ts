@@ -1,4 +1,5 @@
 import { queryArchive } from "@/lib/db";
+import { readClubDisplayNames } from "@/lib/club-display-names";
 import { competitionMetadata } from "@/lib/competition-metadata";
 import { floridaClubInfo, floridaDirectorySlugs } from "@/lib/florida-clubs";
 import { gameColumns, type GameRecord } from "@/lib/game-records";
@@ -26,7 +27,7 @@ const competitionProgramsForQuery = JSON.stringify(Object.entries(competitionMet
 }));
 
 export async function listFloridaTeams(): Promise<Team[]> {
-  const rows = await queryArchive(
+  const archiveTeams = queryArchive(
     `WITH archive_sides AS (
        SELECT g.id, g.championship_id, g.played, side.name, ${teamKeySql("side.name")} AS key
        FROM games g
@@ -46,12 +47,13 @@ export async function listFloridaTeams(): Promise<Team[]> {
      GROUP BY COALESCE(alias.slug, side.key)`,
     [aliasesForQuery, competitionProgramsForQuery, floridaDirectorySlugs],
   );
+  const [rows, displayNames] = await Promise.all([archiveTeams, readClubDisplayNames()]);
   const teams: Team[] = rows.map(({ slug, canonical_name, matches, aliases, programs }) => {
     const info = floridaClubInfo(slug, aliases);
     const recordedPrograms = teamPrograms.filter((program) => clubsBySlug.get(slug)?.programs.has(program) || programs.includes(program));
     return {
       slug,
-      name: canonical_name ?? archivedTeamName(aliases),
+      name: displayNames?.get(slug)?.display_name ?? canonical_name ?? archivedTeamName(aliases),
       matches: Number(matches),
       aliases,
       programs: recordedPrograms.length ? recordedPrograms : ["youth" as const],
@@ -64,7 +66,7 @@ export async function listFloridaTeams(): Promise<Team[]> {
   for (const { slug, name, programs } of clubsBySlug.values()) {
     if (recordedSlugs.has(slug)) continue;
     const info = floridaClubInfo(slug, []);
-    teams.push({ slug, name, programs: [...programs.keys()], aliases: [], matches: 0, city: info?.city, county: info?.county });
+    teams.push({ slug, name: displayNames?.get(slug)?.display_name ?? name, programs: [...programs.keys()], aliases: [], matches: 0, city: info?.city, county: info?.county });
   }
 
   return teams.sort((a, b) => a.name.localeCompare(b.name, "en-US"));
@@ -85,7 +87,7 @@ export async function getTeamProfile(slug: string, page: number, program?: TeamP
   const identity = teamIdentityByKey.get(slug);
   const clubKeys = program ? club?.programs.get(program) : club?.programs.values().next().value;
   const keys = clubKeys ?? identity?.keys ?? [slug];
-  const [profile] = await queryArchive(
+  const archiveProfile = queryArchive(
     `WITH team_games AS (
        SELECT ${gameColumns}, team.home, team.away
        FROM games g
@@ -124,12 +126,13 @@ export async function getTeamProfile(slug: string, page: number, program?: TeamP
      FROM scored`,
     [keys, TEAM_PAGE_SIZE, (page - 1) * TEAM_PAGE_SIZE],
   );
+  const [[profile], displayNames] = await Promise.all([archiveProfile, readClubDisplayNames(slug)]);
 
   const total = Number(profile.total);
   if (!profile.aliases?.length && !club) return null;
 
   return {
-    name: club?.name ?? identity?.name ?? archivedTeamName(profile.aliases),
+    name: displayNames?.get(slug)?.display_name ?? club?.name ?? identity?.name ?? archivedTeamName(profile.aliases),
     aliases: profile.aliases ?? [],
     matches: profile.matches,
     total,
