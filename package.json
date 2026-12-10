@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "import:preview": "node --env-file-if-exists=.env.local scripts/preview-match-import.mjs"
+    "import:preview": "node --env-file-if-exists=.env.local scripts/preview-match-import.mjs",
+    "import:apply": "node --env-file-if-exists=.env.local scripts/apply-match-import.mjs"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.0.2",

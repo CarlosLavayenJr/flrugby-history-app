@@ -62,3 +62,14 @@ example-123,202,2027-03-13,Tampa Krewe (D2),Lakeland (D3),scheduled,,
 ```
 
 Use a championship ID already shown by `/api/championships`. Use a date in `YYYY-MM-DD` format, blank scores for `scheduled`, and both scores for `final`. The report distinguishes new records, completed fixtures, unchanged records, rows needing review, and invalid rows. Results with different scores, reversed teams, competing records, or unfamiliar team labels require review. Each row includes the source file line and any matching archive IDs. Exit code 2 means the report contains rows requiring attention, and 1 indicates a file, format, or database error. The utility accepts UTF-8 CSV files up to 2 MiB.
+
+### Apply a reviewed import
+
+Apply `db/migrations/004_match_import_ledger.sql` to the target database. Generate the preview against the same database used to apply it.
+
+```sh
+npm run --silent import:preview -- SOURCE results.csv > reviewed-preview.json
+npm run --silent import:apply -- SOURCE results.csv reviewed-preview.json
+```
+
+Review the report before running the second command. The entire file must clear validation and conflict checks. The apply command compares the reviewed report again inside its write transaction, records the source identifiers and archive match IDs, and returns a receipt. Repeating an applied file with its original report returns the saved receipt. Completing a fixture in Neon retains its ID and other stored data. A final score alone leaves tries and competition points as recorded. Start with a separate Neon branch when testing an import.
