@@ -5,7 +5,7 @@ import { teamLogoAsset } from "@/app/components/team-logo";
 import { listFloridaTeams } from "@/lib/teams";
 
 export const metadata: Metadata = {
-  title: "Teams | Florida Rugby History",
+  title: "Teams",
 };
 
 export default async function TeamsPage({ searchParams }: PageProps<"/teams">) {

@@ -14,7 +14,7 @@ const loadCompetition = cache((id: string) => /^\d{1,9}$/.test(id) ? getCompetit
 
 export async function generateMetadata({ params }: PageProps<"/competitions/[id]">): Promise<Metadata> {
   const competition = await loadCompetition((await params).id);
-  return competition ? { title: `${competition.name} · ${seasonLabel(competition.season)} | Florida Rugby History` } : {};
+  return competition ? { title: `${competition.name} · ${seasonLabel(competition.season)}` } : {};
 }
 
 export default async function CompetitionPage({ params, searchParams }: PageProps<"/competitions/[id]">) {

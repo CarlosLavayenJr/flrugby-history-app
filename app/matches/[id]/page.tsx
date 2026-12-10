@@ -22,15 +22,15 @@ const fixtureStatuses = {
 
 export async function generateMetadata({ params }: PageProps<"/matches/[id]">): Promise<Metadata> {
   const game = await loadMatch((await params).id);
-  if (!game) return { title: "Match not found | Florida Rugby History" };
+  if (!game) return { title: "Match not found" };
 
-  const title = `${matchTitle(game)}${game.date ? ` · ${gameDateLabel(game.date)}` : ""} | Florida Rugby History`;
+  const title = `${matchTitle(game)}${game.date ? ` · ${gameDateLabel(game.date)}` : ""}`;
   const score = finalScore(game);
   const description = `${matchTitle(game)} in ${game.championship}${game.date ? ` on ${gameDateLabel(game.date)}` : ""}. ${score
     ? `Final score ${score.join("–")}.`
     : "View the match information."}`;
   const url = siteUrl(matchHref(game.id));
-  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url, type: "website" } };
+  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url, type: "website", siteName: "FLRugby" } };
 }
 
 export default async function MatchPage({ params }: PageProps<"/matches/[id]">) {

@@ -3,8 +3,8 @@ import "./globals.css";
 import { SiteShell } from "./components/site-shell";
 
 export const metadata: Metadata = {
-  title: "FL Rugby History",
-  description: "Florida rugby game results and history",
+  title: { default: "FLRugby | Florida Rugby Results & Standings", template: "%s | FLRugby" },
+  description: "Florida rugby results, upcoming fixtures, and standings from past and current seasons.",
   icons: { icon: "/brand/florida-rugby-stacked.png" },
 };
 

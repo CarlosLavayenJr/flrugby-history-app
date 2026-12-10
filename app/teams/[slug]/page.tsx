@@ -24,7 +24,7 @@ export async function generateMetadata({ params, searchParams }: PageProps<"/tea
   const profile = await loadTeamProfile(team.slug, requestedPage(filters.page), team.program);
   if (!profile) return {};
   const label = team.program ? ` ${teamProgramLabels[team.program]}` : "";
-  return { title: `${profile.name}${label} | Florida Rugby History` };
+  return { title: `${profile.name}${label}` };
 }
 
 function validSlug(slug: string) {

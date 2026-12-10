@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { CompetitionDirectory } from "@/app/components/competition-directory";
 import { listCompetitions } from "@/lib/competitions";
 
-export const metadata: Metadata = { title: "Competitions | Florida Rugby History" };
+export const metadata: Metadata = { title: "Competitions" };
 
 export default async function CompetitionsPage({ searchParams }: PageProps<"/competitions">) {
   const [{ season }, competitions] = await Promise.all([searchParams, listCompetitions()]);
