@@ -86,6 +86,7 @@ export default async function AdminPage({ searchParams }: PageProps<"/admin">) {
       ) : (
         <section aria-labelledby="admin-club-directory">
           <h2 id="admin-club-directory">Florida clubs</h2>
+          <Link className="secondary" href="/admin/aliases">Review archive team names</Link>
           <form className="filters" action="/admin">
             <label>Search clubs <input type="search" name="q" defaultValue={term} maxLength={100} /></label>
             <button className="primary" type="submit">Search</button>

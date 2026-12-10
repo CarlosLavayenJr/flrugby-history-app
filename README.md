@@ -27,6 +27,8 @@ Set `SITE_URL` to the public origin on deployment to populate canonical match li
 3. Set `AUTH_GITHUB_ID`, `AUTH_GITHUB_SECRET`, a randomly generated `AUTH_SECRET`, and `ADMIN_GITHUB_ACCOUNT_ID` in the server environment. The admin account ID is the numeric GitHub user ID. `gh api users/YOUR_GITHUB_LOGIN --jq .id` returns it.
 4. Open `/admin` and select a club to edit. Use a separate Neon branch when testing the workflow from a deployment preview.
 
+Apply `db/migrations/003_club_team_aliases.sql` before saving changes from the archive label review queue. The queue covers standalone labels already identified as Florida teams and shows their played-match counts and competitions. Assign a label to a club program or confirm it belongs to a separate profile. Assignments update directory search, old profile URLs, and program match history. Competition standings retain their squad-level identities. Undoing a decision returns the label to review and records who reversed it.
+
 ## Team identities
 
 `lib/team-clubs.ts` assigns reviewed archive labels to clubs and their Men’s, Youth, or Women’s programs. The team directory shows one entry per reviewed club, and old squad URLs open the relevant program. Florida directory entries use Youth when neither a reviewed program nor competition records classify them.

@@ -92,7 +92,7 @@ export function TeamDirectory({ teams, initialQuery, reviewingCrests }: { teams:
                 <ul className="team-location-clubs">
                   {previewTeams.map((team) => (
                     <li key={team.slug}>
-                      <Link href={teamSearchHref(team.slug, query, program)} prefetch={false}>
+                      <Link href={teamSearchHref(team, query, program)} prefetch={false}>
                         <TeamLogo name={team.name} slug={team.slug} size={26} />
                         {team.name}
                       </Link>
@@ -133,7 +133,7 @@ export function TeamDirectory({ teams, initialQuery, reviewingCrests }: { teams:
       {found.length > 0 ? (
         <ul className="team-grid" aria-label="Teams">
           {found.slice(0, limit).map((team) => {
-            const activeProgram = teamSearchProgram(team.slug, query, program);
+            const activeProgram = teamSearchProgram(team, query, program);
             return (
               <li key={team.slug}>
                 <Link className="team-card" style={clubPaletteStyle(team.slug, activeProgram)} href={teamProfileHref(team.slug, activeProgram)} prefetch={false}>

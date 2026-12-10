@@ -1,7 +1,7 @@
 import { teamAliases } from "@/lib/team-aliases";
 import { teamClubs, teamProgramLabels, teamPrograms, type TeamProgram } from "@/lib/team-clubs";
 
-export type Team = { slug: string; name: string; matches: number; aliases: string[]; programs: TeamProgram[]; city?: string; county?: string };
+export type Team = { slug: string; name: string; matches: number; aliases: string[]; programs: TeamProgram[]; city?: string; county?: string; assignedPrograms?: Partial<Record<string, TeamProgram>> };
 
 export function normalizedTeamKey(name: string) {
   return name.replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "").toLowerCase();
@@ -71,14 +71,17 @@ export function teamProfileHref(slug: string, program?: TeamProgram, page = 1) {
   return `/teams/${slug}${query ? `?${query}` : ""}`;
 }
 
-export function teamSearchProgram(slug: string, query: string, program?: TeamProgram) {
+export function teamSearchProgram({ slug, assignedPrograms }: Team, query: string, program?: TeamProgram) {
   if (program) return program;
-  const membership = clubProgramByKey.get(normalizedTeamKey(query));
+  const key = normalizedTeamKey(query);
+  const assigned = assignedPrograms && Object.hasOwn(assignedPrograms, key) ? assignedPrograms[key] : undefined;
+  if (assigned) return assigned;
+  const membership = clubProgramByKey.get(key);
   return membership?.slug === slug ? membership.program : clubsBySlug.get(slug)?.programs.keys().next().value;
 }
 
-export function teamSearchHref(slug: string, query: string, program?: TeamProgram) {
-  return teamProfileHref(slug, teamSearchProgram(slug, query, program));
+export function teamSearchHref(team: Team, query: string, program?: TeamProgram) {
+  return teamProfileHref(team.slug, teamSearchProgram(team, query, program));
 }
 
 function searchText(value: string) {
