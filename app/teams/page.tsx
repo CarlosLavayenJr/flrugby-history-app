@@ -3,10 +3,15 @@ import Link from "next/link";
 import { TeamDirectory } from "@/app/components/team-directory";
 import { teamLogoAsset } from "@/app/components/team-logo";
 import { listFloridaTeams } from "@/lib/teams";
+import { siteUrl } from "@/lib/site-url";
 
-export const metadata: Metadata = {
-  title: "Teams",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  return {
+    title: "Teams",
+    description: "Find Florida rugby clubs by team name, city, or county, and explore their programs and match histories.",
+    alternates: { canonical: siteUrl("/teams") },
+  };
+}
 
 export default async function TeamsPage({ searchParams }: PageProps<"/teams">) {
   const [params, teams] = await Promise.all([searchParams, listFloridaTeams()]);
