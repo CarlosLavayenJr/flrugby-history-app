@@ -50,6 +50,7 @@ export default async function AdminPage({ searchParams }: PageProps<"/admin">) {
         <h1>Club admin</h1>
         <form action={signOutOfAdmin}><button type="submit" className="secondary">Sign out</button></form>
       </div>
+      <Link className="secondary" href="/admin/imports">Match imports</Link>
       {status && <p className="message" role="status">{status}</p>}
       {selected ? (
         <section aria-labelledby="admin-club-name">

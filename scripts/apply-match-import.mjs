@@ -1,6 +1,7 @@
 import { Pool } from "@neondatabase/serverless";
 import { applyReviewedMatchImport, ImportApprovalError } from "../lib/apply-match-import.mjs";
-import { isImportSource, readImportFile } from "./read-match-import-file.mjs";
+import { isImportSource } from "../lib/match-import.mjs";
+import { readImportFile } from "./read-match-import-file.mjs";
 
 async function main() {
   const [source, path, previewPath] = process.argv.slice(2);

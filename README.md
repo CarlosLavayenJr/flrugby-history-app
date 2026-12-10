@@ -82,3 +82,5 @@ npm run --silent import:apply -- SOURCE results.csv reviewed-preview.json
 ```
 
 Review the report before running the second command. The entire file must clear validation and conflict checks. The apply command compares the reviewed report again inside its write transaction, records the source identifiers and archive match IDs, and returns a receipt. Repeating an applied file with its original report returns the saved receipt. Completing a fixture in Neon retains its ID and other stored data. A final score alone leaves tries and competition points as recorded. Start with a separate Neon branch when testing an import.
+
+With club admin sign-in configured, apply `db/migrations/005_admin_match_import_drafts.sql` to use `/admin/imports`. Browser uploads accept UTF-8 CSV files up to 750 KiB. Each review stays available to its uploader for 24 hours. Approved browser imports record the approver’s GitHub account ID in the ledger. The original upload is cleared after approval or when the preview is discarded. A later upload clears expired drafts belonging to that account.

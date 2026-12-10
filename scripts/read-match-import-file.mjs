@@ -1,9 +1,5 @@
 import { open } from "node:fs/promises";
 
-export function isImportSource(source) {
-  return /^[a-z0-9][a-z0-9.-]{0,63}$/.test(source ?? "");
-}
-
 export async function readImportFile(path, maxBytes) {
   const file = await open(path, "r");
   try {

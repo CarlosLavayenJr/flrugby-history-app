@@ -1,7 +1,7 @@
 import { neon } from "@neondatabase/serverless";
 import { archiveLookupSql, buildImportPreview, competitionLookupSql, importCompetitionIds } from "../lib/match-import-archive.mjs";
-import { parseMatchImport } from "../lib/match-import.mjs";
-import { isImportSource, readImportFile } from "./read-match-import-file.mjs";
+import { isImportSource, parseMatchImport } from "../lib/match-import.mjs";
+import { readImportFile } from "./read-match-import-file.mjs";
 
 async function readArchive(ids) {
   if (!process.env.DATABASE_URL) throw new Error("Set DATABASE_URL to the Neon archive connection.");
