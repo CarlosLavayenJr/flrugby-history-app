@@ -4,7 +4,50 @@ import { revalidatePath } from "next/cache";
 import { notFound, redirect } from "next/navigation";
 import { adminAuthConfigured, getAdminAccount, signIn, signOut } from "@/lib/admin-auth";
 import { readClubDisplayNames, updateClubDisplayName } from "@/lib/club-display-names";
-import { listFloridaTeams } from "@/lib/teams";
+import { readTeamAliasDecisions, revokeClubTeamAlias, saveClubTeamAliasDecision } from "@/lib/club-team-aliases";
+import { teamPrograms } from "@/lib/team-clubs";
+import { clubsBySlug } from "@/lib/team-directory";
+import { listFloridaTeams, listReviewableTeamLabels } from "@/lib/teams";
+
+function refreshAliasPages(status: "saved" | "separate" | "restored") {
+  revalidatePath("/teams");
+  revalidatePath("/teams/[slug]", "page");
+  revalidatePath("/api/teams");
+  revalidatePath("/sitemap.xml");
+  redirect(`/admin/aliases?status=${status}`);
+}
+
+export async function saveTeamAlias(form: FormData) {
+  const accountId = await getAdminAccount();
+  if (!accountId) redirect("/admin");
+  const key = form.get("key");
+  const target = form.get("target");
+  if (typeof key !== "string" || typeof target !== "string") notFound();
+
+  let assignment = null;
+  if (target !== "separate") {
+    const [slug, selectedProgram, ...extra] = target.split(":");
+    const program = teamPrograms.find((entry) => entry === selectedProgram);
+    if (extra.length || !program || !clubsBySlug.get(slug)?.programs.has(program)) redirect("/admin/aliases?status=invalid");
+    assignment = { slug, program };
+  }
+  if (!(await readTeamAliasDecisions())) redirect("/admin/aliases?status=unavailable");
+  if (!(await listReviewableTeamLabels()).some((entry) => entry.key === key)) notFound();
+
+  if (!(await saveClubTeamAliasDecision(key, assignment, accountId))) redirect("/admin/aliases?status=conflict");
+  refreshAliasPages(assignment ? "saved" : "separate");
+}
+
+export async function undoTeamAlias(form: FormData) {
+  const accountId = await getAdminAccount();
+  if (!accountId) redirect("/admin");
+  const key = form.get("key");
+  const id = form.get("assignment");
+  if (typeof key !== "string" || typeof id !== "string" || !/^[1-9]\d{0,9}$/.test(id) || Number(id) > 2147483647) notFound();
+  const assignment = (await readTeamAliasDecisions())?.find((entry) => entry.id === Number(id) && entry.team_key === key);
+  if (!assignment || !(await revokeClubTeamAlias(assignment.id, key, accountId))) redirect("/admin/aliases?status=conflict");
+  refreshAliasPages("restored");
+}
 
 export async function signInToAdmin() {
   if (!adminAuthConfigured()) notFound();

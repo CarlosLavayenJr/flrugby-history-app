@@ -4,6 +4,7 @@ import Link from "next/link";
 import { TeamLogo, teamProfileLogoSlug } from "@/app/components/team-logo";
 import { notFound, redirect } from "next/navigation";
 import { MatchList } from "@/app/components/match-list";
+import { isReviewableTeamKey, readClubTeamAliases } from "@/lib/club-team-aliases";
 import { floridaClubInfo } from "@/lib/florida-clubs";
 import { teamProgramLabels } from "@/lib/team-clubs";
 import { clubProgramByKey, clubsBySlug, teamIdentityByKey, teamProfileHref } from "@/lib/team-directory";
@@ -19,7 +20,7 @@ function requestedPage(page: string | string[] | undefined) {
 export async function generateMetadata({ params, searchParams }: PageProps<"/teams/[slug]">): Promise<Metadata> {
   const [{ slug }, filters] = await Promise.all([params, searchParams]);
   if (!validSlug(slug)) return {};
-  const team = resolveTeam(slug, filters.program);
+  const team = await resolveTeam(slug, filters.program);
   const profile = await loadTeamProfile(team.slug, requestedPage(filters.page), team.program);
   if (!profile) return {};
   const label = team.program ? ` ${teamProgramLabels[team.program]}` : "";
@@ -30,7 +31,11 @@ function validSlug(slug: string) {
   return /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) && slug !== "bye";
 }
 
-function resolveTeam(slug: string, input: string | string[] | undefined) {
+async function resolveTeam(slug: string, input: string | string[] | undefined) {
+  if (isReviewableTeamKey(slug)) {
+    const assigned = (await readClubTeamAliases())?.find(({ team_key }) => team_key === slug);
+    if (assigned) return { slug: assigned.club_slug, program: assigned.program, programs: [] };
+  }
   const membership = clubProgramByKey.get(slug);
   const club = clubsBySlug.get(slug) ?? (membership && clubsBySlug.get(membership.slug));
   if (!club) return { slug: teamIdentityByKey.get(slug)?.slug ?? slug, programs: [] };
@@ -46,7 +51,7 @@ export default async function TeamPage({ params, searchParams }: PageProps<"/tea
   if (!validSlug(slug)) notFound();
 
   const page = requestedPage(filters.page);
-  const { slug: canonicalSlug, program, programs } = resolveTeam(slug, filters.program);
+  const { slug: canonicalSlug, program, programs } = await resolveTeam(slug, filters.program);
   if (canonicalSlug !== slug || (filters.program && filters.program !== program)) {
     redirect(teamProfileHref(canonicalSlug, program, page));
   }
