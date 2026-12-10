@@ -21,10 +21,10 @@ function requestedPage(page: string | string[] | undefined) {
 export async function generateMetadata({ params, searchParams }: PageProps<"/teams/[slug]">): Promise<Metadata> {
   const [{ slug }, filters] = await Promise.all([params, searchParams]);
   if (!validSlug(slug)) return {};
-  const page = requestedPage(filters.page);
   const team = resolveTeam(slug, filters.program);
-  const profile = await loadTeamProfile(team.slug, page, team.program);
+  const profile = await loadTeamProfile(team.slug, requestedPage(filters.page), team.program);
   if (!profile) return {};
+  const page = requestedPage(filters.page);
   const label = team.program ? ` ${teamProgramLabels[team.program]}` : "";
   const name = `${profile.name}${label}`;
   const title = page > 1 ? `${name} · Match history page ${page}` : name;
