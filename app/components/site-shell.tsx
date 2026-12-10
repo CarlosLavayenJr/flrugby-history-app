@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { ExternalLink } from "./external-link";
 
 function SiteHeader({ pathname }: { pathname: string }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -80,7 +81,12 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
     <div className="site">
       <SiteHeader key={pathname} pathname={pathname} />
       {children}
-      <footer><div className="wrap">Florida Rugby History</div></footer>
+      <footer>
+        <div className="wrap site-footer-content">
+          <span>Florida Rugby History</span>
+          <span>Historical match stats from <ExternalLink href="https://rugbyfl.com/">RugbyFL</ExternalLink></span>
+        </div>
+      </footer>
     </div>
   );
 }

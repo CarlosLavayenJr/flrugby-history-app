@@ -1,8 +1,14 @@
 import type { ReactNode } from "react";
 
-export function ExternalLink({ href, className, children }: { href: string; className?: string; children: ReactNode }) {
-  const hostname = URL.parse(href)?.hostname;
-  const isClaymores = hostname === "claymoresrfc.com" || hostname === "www.claymoresrfc.com";
+function isClaymoresWebsite(href: string) {
+  try {
+    const { hostname } = new URL(href);
+    return hostname === "claymoresrfc.com" || hostname === "www.claymoresrfc.com";
+  } catch {
+    return false;
+  }
+}
 
-  return <a className={className} href={href} rel={isClaymores ? undefined : "nofollow"}>{children}</a>;
+export function ExternalLink({ href, className, children }: { href: string; className?: string; children: ReactNode }) {
+  return <a className={className} href={href} rel={isClaymoresWebsite(href) ? undefined : "nofollow"}>{children}</a>;
 }
