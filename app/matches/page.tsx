@@ -11,7 +11,7 @@ function matchView({ view, played }: Awaited<PageProps<"/matches">["searchParams
 
 export async function generateMetadata({ searchParams }: PageProps<"/matches">): Promise<Metadata> {
   const view = matchView(await searchParams);
-  return { title: `${view === "fixtures" ? "Fixtures" : "Match archive"} | Florida Rugby History` };
+  return { title: view === "fixtures" ? "Fixtures" : "Match archive" };
 }
 
 export default async function MatchesPage({ searchParams }: PageProps<"/matches">) {

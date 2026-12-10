@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { ExternalLink } from "./external-link";
 
 function SiteHeader({ pathname }: { pathname: string }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -39,7 +40,7 @@ function SiteHeader({ pathname }: { pathname: string }) {
       }}
     >
       <div className="wrap topbar">
-        <Link className="brand" href="/" aria-label="Florida Rugby home" onClick={() => setMenuOpen(false)}>
+        <Link className="brand" href="/" aria-label="FLRugby home" onClick={() => setMenuOpen(false)}>
           <span className="brand-lockup">
             <Image src="/brand/florida-rugby-nav.png" width={202} height={114} alt="" />
           </span>
@@ -80,7 +81,12 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
     <div className="site">
       <SiteHeader key={pathname} pathname={pathname} />
       {children}
-      <footer><div className="wrap">Florida Rugby History</div></footer>
+      <footer>
+        <div className="wrap site-footer-content">
+          <span>FLRugby</span>
+          <span>Historical match stats from <ExternalLink href="https://rugbyfl.com/">RugbyFL</ExternalLink></span>
+        </div>
+      </footer>
     </div>
   );
 }

@@ -1,6 +1,6 @@
-# Florida Rugby History
+# FLRugby
 
-A searchable archive of Florida rugby matches and championships.
+Florida rugby results, upcoming fixtures, and standings from past and current seasons.
 
 ## Local development
 

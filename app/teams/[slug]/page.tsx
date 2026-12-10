@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { TeamLogo, teamProfileLogoSlug } from "@/app/components/team-logo";
 import { notFound, redirect } from "next/navigation";
+import { ExternalLink } from "@/app/components/external-link";
 import { MatchList } from "@/app/components/match-list";
 import { floridaClubInfo } from "@/lib/florida-clubs";
 import { teamProgramLabels } from "@/lib/team-clubs";
@@ -23,7 +24,7 @@ export async function generateMetadata({ params, searchParams }: PageProps<"/tea
   const profile = await loadTeamProfile(team.slug, requestedPage(filters.page), team.program);
   if (!profile) return {};
   const label = team.program ? ` ${teamProgramLabels[team.program]}` : "";
-  return { title: `${profile.name}${label} | Florida Rugby History` };
+  return { title: `${profile.name}${label}` };
 }
 
 function validSlug(slug: string) {
@@ -78,7 +79,7 @@ export default async function TeamPage({ params, searchParams }: PageProps<"/tea
             {clubInfo && (
               <div className="club-info">
                 <p>{clubInfo.city}, FL <span aria-hidden="true">·</span> {clubInfo.county} County{clubInfo.founded && <> <span aria-hidden="true">·</span> Founded {clubInfo.founded}</>}</p>
-                {clubInfo.website && <a href={clubInfo.website}>Club website <span aria-hidden="true">↗</span></a>}
+                {clubInfo.website && <ExternalLink href={clubInfo.website}>Club website <span aria-hidden="true">↗</span></ExternalLink>}
               </div>
             )}
           </div>

@@ -40,8 +40,8 @@ export default async function Home({ searchParams }: PageProps<"/">) {
     <main className="wrap hub-page">
       <section className="hub-intro" aria-labelledby="home-title">
         <div className="hub-intro-copy">
-          <h1 id="home-title">Florida Rugby</h1>
-          <p>Scores, standings and team histories from across the Sunshine State.</p>
+          <h1 id="home-title">FLRugby</h1>
+          <p>Your home for Florida rugby results, upcoming fixtures, and standings from past and current seasons.</p>
           <div className="hub-actions">
             <Link className="primary" href="/competitions">Explore competitions <span aria-hidden="true">→</span></Link>
             <Link className="secondary" href="/teams">Find a team</Link>
